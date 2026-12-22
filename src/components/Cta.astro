@@ -1,0 +1,17 @@
+---
+import Img from './Img.astro';
+import { ui } from '../data/ui.js';
+import { url } from '../data/routes.js';
+const { lang, product } = Astro.props;
+const t = ui[lang];
+---
+<section class="cta">
+  <div class="wrap cta-in">
+    <div>
+      <h2>{t.cta[0]}</h2>
+      <p>{t.cta[1]}</p>
+      <a class="btn brown" href={url(lang, 'quote') + (product ? `?product=${product}` : '')}>{t.quote}</a>
+    </div>
+    <Img name="gousses" widths={[300, 458]} sizes="(max-width: 760px) 180px, 300px" class="cta-img" />
+  </div>
+</section>

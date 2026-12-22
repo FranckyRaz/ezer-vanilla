@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro';
+import { ui } from '../data/ui.js';
+import { site } from '../data/site.js';
+const { lang } = Astro.props;
+const t = ui[lang];
+const x = t.legal;
+---
+<Base {lang} page="legal" title={x.title} desc={x.desc}>
+  <section class="wrap page-head"><h1>{x.title}</h1></section>
+  <div class="wrap sheet legal">
+    <h2>{x.publisher}</h2>
+    <dl>
+      {/* TODO: replace each placeholder with the details supplied by Ezer */}
+      {x.rows.map((r) => <div><dt>{r}</dt><dd class="todo">{x.pending}</dd></div>)}
+      <div><dt>{x.address}</dt><dd>{site.address}</dd></div>
+      <div><dt>{x.phone}</dt><dd>{site.phone}</dd></div>
+    </dl>
+    <h2>{x.privacyTitle}</h2>
+    <div class="measure">{x.privacy.map((p) => <p>{p}</p>)}</div>
+  </div>
+</Base>

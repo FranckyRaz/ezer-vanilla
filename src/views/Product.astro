@@ -1,0 +1,70 @@
+---
+import Base from '../layouts/Base.astro';
+import Img from '../components/Img.astro';
+import Card from '../components/Card.astro';
+import Cta from '../components/Cta.astro';
+import { ui } from '../data/ui.js';
+import { url } from '../data/routes.js';
+import { products } from '../data/products.js';
+import { value, specRows } from '../data/format.js';
+const { lang, id } = Astro.props;
+const t = ui[lang];
+const i = products.findIndex((p) => p.id === id);
+const p = products[i];
+const c = p[lang];
+const others = [1, 2, 3].map((n) => products[(i + n) % products.length]);
+---
+<Base {lang} {id} page="product" title={c.name} desc={c.intro}>
+  <section class="wrap product">
+    <div class="gallery">
+      <div class="stage">
+        {p.images.map((n, k) => <div class:list={['shot', { on: k === 0 }]}><Img name={n} alt={`${c.name}, ${k + 1}`} sizes="(max-width: 900px) 100vw, 620px" eager={k === 0} /></div>)}
+      </div>
+      {p.images.length > 1 && <div class="thumbs">
+        {p.images.map((n, k) => <button type="button" aria-label={`${t.product.gallery} ${k + 1}`} aria-pressed={k === 0 ? 'true' : 'false'}><Img name={n} widths={[200]} sizes="84px" /></button>)}
+      </div>}
+    </div>
+    <div class="intro">
+      <a class="link back" href={url(lang, 'products')}>{t.product.back}</a>
+      <h1>{c.name}</h1>
+      <p class="kind"><strong>{c.grade}</strong> {c.kind}</p>
+      <p class="lead">{c.intro}</p>
+      <dl class="facts">{p.facts.map((k) => <div><dt>{t.specs[k]}</dt><dd>{value(p, k, lang)}</dd></div>)}</dl>
+      <a class="btn" href={`${url(lang, 'quote')}?product=${id}`}>{t.quote}</a>
+    </div>
+  </section>
+
+  <section class="section cream">
+    <div class="wrap sheet">
+      <h2>{t.product.sheet}</h2>
+      <dl>{specRows(p, lang).map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+    </div>
+  </section>
+
+  <section class="section wrap two">
+    <h2>{c.whyTitle}</h2>
+    <div class="measure">{c.why.map((x) => <p>{x}</p>)}</div>
+  </section>
+
+  <section class="wrap uses">
+    <h2>{c.usesTitle}</h2>
+    <div class="grid three">
+      {c.uses.map(([a, b], k) => <div class="use"><Img name={p.useImages[k]} sizes="(max-width: 760px) 100vw, 400px" /><h3>{a}</h3><p>{b}</p></div>)}
+    </div>
+    <div class="aud"><h3>{t.product.audience}</h3><ul>{c.audience.map((x) => <li>{x}</li>)}</ul></div>
+  </section>
+
+  <section class="section wrap">
+    <h2>{t.product.others}</h2>
+    <div class="grid three">{others.map((o) => <Card product={o} {lang} />)}</div>
+  </section>
+  <Cta {lang} product={id} />
+</Base>
+<script>
+  const thumbs = [...document.querySelectorAll('.thumbs button')];
+  const shots = document.querySelectorAll('.shot');
+  thumbs.forEach((b, i) => b.addEventListener('click', () => {
+    thumbs.forEach((x, k) => x.setAttribute('aria-pressed', String(k === i)));
+    shots.forEach((s, k) => s.classList.toggle('on', k === i));
+  }));
+</script>

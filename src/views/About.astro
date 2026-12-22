@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro';
+import Img from '../components/Img.astro';
+import Cta from '../components/Cta.astro';
+import { ui } from '../data/ui.js';
+import { url } from '../data/routes.js';
+const { lang } = Astro.props;
+const t = ui[lang];
+const x = t.about;
+---
+<Base {lang} page="about" title={x.title} desc={x.desc}>
+  <section class="wrap page-head"><h1>{x.title}</h1><p>{x.lead}</p></section>
+  <div class="wrap"><Img name="sechage-3" alt={t.alt.drying} eager widths={[700, 1100, 1448]} class="wide" /></div>
+  <section class="section wrap split">
+    <Img name="atelier-portrait" alt={t.alt.portrait} sizes="(max-width: 900px) 100vw, 560px" class="tall" />
+    <div class="prose"><h2>{x.storyTitle}</h2>{x.story.map((p) => <p>{p}</p>)}<a class="link" href={url(lang, 'knowhow')}>{t.home.processLink}</a></div>
+  </section>
+  <section class="section green">
+    <div class="wrap two"><div><h2>{x.promiseTitle}</h2><p class="big-text">{x.promise}</p></div><ul class="ticks">{x.points.map((p) => <li>{p}</li>)}</ul></div>
+  </section>
+  <Cta {lang} />
+</Base>

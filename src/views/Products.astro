@@ -1,0 +1,44 @@
+---
+import Base from '../layouts/Base.astro';
+import Card from '../components/Card.astro';
+import Cta from '../components/Cta.astro';
+import { ui } from '../data/ui.js';
+import { url } from '../data/routes.js';
+import { products } from '../data/products.js';
+import { value } from '../data/format.js';
+const { lang } = Astro.props;
+const t = ui[lang];
+const x = t.products;
+const cell = (p, k) => p[lang][k + 'Text'] ?? (k in p.data ? value(p, k, lang) : '–');
+---
+<Base {lang} page="products" title={x.title} desc={x.desc}>
+  <section class="wrap page-head"><h1>{x.title}</h1><p>{x.lead}</p></section>
+  {Object.keys(t.families).map((f) => (
+    <section class="wrap family">
+      <h2>{t.families[f]}</h2>
+      <div class="grid three">{products.filter((p) => p.family === f).map((p) => <Card product={p} {lang} />)}</div>
+    </section>
+  ))}
+  <section class="wrap family"><h2>{t.spices[0]}</h2><p class="measure">{t.spices[1]}</p><a class="link" href={url(lang, 'quote') + '?product=spices'}>{t.quote}</a></section>
+  <section class="section cream">
+    <div class="wrap">
+      <h2 id="compare">{x.compare}</h2>
+      <div class="scroll" tabindex="0" role="region" aria-labelledby="compare">
+        <table>
+          <thead><tr><th scope="col">{x.product}</th><th scope="col">{x.grade}</th>{['moisture', 'length', 'vanillin'].map((k) => <th scope="col">{t.specs[k]}</th>)}<th scope="col">{x.best}</th></tr></thead>
+          <tbody>
+            {products.map((p) => (
+              <tr>
+                <th scope="row"><a href={url(lang, 'product', p.id)}>{p[lang].name}</a></th>
+                <td>{p[lang].grade}</td>
+                {['moisture', 'length', 'vanillin'].map((k) => <td>{cell(p, k)}</td>)}
+                <td>{p[lang].uses[0][0]}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+  <Cta {lang} />
+</Base>

@@ -1,0 +1,9 @@
+---
+import { Picture } from 'astro:assets';
+const files = import.meta.glob('../assets/img/*.{jpg,png}', { eager: true, import: 'default' });
+const { name, alt = '', sizes = '100vw', eager = false, widths = [400, 700, 1000, 1500], class: cls } = Astro.props;
+const src = files[`../assets/img/${name}.jpg`] ?? files[`../assets/img/${name}.png`];
+if (!src) throw new Error(`Unknown image: ${name}`);
+const w = [...new Set(widths.map((x) => Math.min(x, src.width)))];
+---
+<Picture {src} {alt} widths={w} {sizes} formats={['webp']} quality={74} loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : undefined} class={cls} />

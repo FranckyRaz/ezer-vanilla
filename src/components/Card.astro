@@ -1,0 +1,15 @@
+---
+import Img from './Img.astro';
+import { ui } from '../data/ui.js';
+import { url } from '../data/routes.js';
+const { product, lang, big = false } = Astro.props;
+const p = product[lang];
+---
+<a class:list={['card', { big }]} href={url(lang, 'product', product.id)}>
+  <Img name={product.images[0]} alt="" sizes={big ? '(max-width: 760px) 40vw, 600px' : '(max-width: 760px) 40vw, 300px'} />
+  <span class="card-body">
+    <h3>{p.name}</h3>
+    <span class="card-text">{p.short}</span>
+    <span class="more">{ui[lang].see}</span>
+  </span>
+</a>

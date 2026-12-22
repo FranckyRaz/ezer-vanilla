@@ -1,0 +1,31 @@
+---
+import Base from '../layouts/Base.astro';
+import Img from '../components/Img.astro';
+import Steps from '../components/Steps.astro';
+import Cta from '../components/Cta.astro';
+import { ui } from '../data/ui.js';
+const { lang } = Astro.props;
+const t = ui[lang];
+const x = t.knowhow;
+const shots = [['pollinisation', 'pollination'], ['atelier-equipe', 'team'], ['bottes', 'hands'], ['atelier-bottelage', 'bundle']];
+---
+<Base {lang} page="knowhow" title={x.title} desc={x.desc}>
+  <section class="wrap page-head"><h1>{x.title}</h1><p>{x.lead}</p></section>
+  <div class="wrap"><Img name="sechage-1" alt={t.alt.drying} eager widths={[700, 1100, 1448]} class="wide" /></div>
+  <section class="section wrap"><h2>{x.prepTitle}</h2><Steps {lang} /></section>
+  <section class="section cream">
+    <div class="wrap split">
+      <Img name="controle" alt={t.alt.check} sizes="(max-width: 900px) 100vw, 560px" class="tall" />
+      <div class="prose">
+        <h2>{x.qualityTitle}</h2><p>{x.quality}</p>
+        <h3>{x.criteriaTitle}</h3><ul class="ticks">{x.criteria.map((c) => <li>{c}</li>)}</ul>
+        <h3>{x.packTitle}</h3><p>{x.pack}</p>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap">
+    <h2>{x.gallery}</h2>
+    <div class="photos">{shots.map(([n, a]) => <Img name={n} alt={t.alt[a]} sizes="(max-width: 760px) 50vw, 300px" />)}</div>
+  </section>
+  <Cta {lang} />
+</Base>
