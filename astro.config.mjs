@@ -6,5 +6,5 @@ export default defineConfig({
   site: process.env.SITE_URL || 'https://ezer-vanilla.com',
   base: process.env.BASE_PATH || '/',
   trailingSlash: 'always',
-  integrations: [sitemap({ i18n: { defaultLocale: 'fr', locales: { fr: 'fr', en: 'en', zh: 'zh-CN' } } })],
+  integrations: [sitemap({ filter: (page) => !page.endsWith('/admin/'), i18n: { defaultLocale: 'fr', locales: { fr: 'fr', en: 'en', zh: 'zh-CN' } } })],
 });
