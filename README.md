@@ -47,6 +47,8 @@ are told that nothing was sent.
 - [ ] Split vanilla: figures, real photo and uses (no data sheet existed)
 - [ ] Extraction vanilla: real photo (currently a photo from the Cuts page)
 - [ ] Confirm Gourmet moisture (30–35 %; the old text also said 38 %) and Rouge Europe (20–25 %; also 22–26 %)
+- [ ] Confirm how TK is dried: the old page said both "in the shade" and "alternating sun and shade"
+- [ ] Audience measurement: the old site used Google Site Kit, the new one has none. If it is added, update the legal page
 - [ ] List of spices for sale
 - [ ] Logo in vector format (current file is only 251 px wide)
 - [ ] Chinese texts reviewed by a native speaker

@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import Img from '../components/Img.astro';
 import Cta from '../components/Cta.astro';
 import { ui } from '../data/ui.js';
+import { site } from '../data/site.js';
 import { url } from '../data/routes.js';
 const { lang } = Astro.props;
 const t = ui[lang];
@@ -16,7 +17,7 @@ const x = t.about;
     <div class="prose"><h2>{x.storyTitle}</h2>{x.story.map((p) => <p>{p}</p>)}<a class="link" href={url(lang, 'knowhow')}>{t.home.processLink}</a></div>
   </section>
   <section class="section green">
-    <div class="wrap two"><div><h2>{x.promiseTitle}</h2><p class="big-text">{x.promise}</p></div><ul class="ticks">{x.points.map((p) => <li>{p}</li>)}</ul></div>
+    <div class="wrap two"><div><h2>{x.promiseTitle}</h2><p class="big-text">{x.promise}</p><p class="slogan" lang="en">{site.slogan}</p></div><ul class="ticks">{x.points.map((p) => <li>{p}</li>)}</ul></div>
   </section>
   <Cta {lang} />
 </Base>

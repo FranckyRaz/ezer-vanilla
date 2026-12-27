@@ -43,7 +43,7 @@ const others = [1, 2, 3].map((n) => products[(i + n) % products.length]);
 
   <section class="section wrap two">
     <h2>{c.whyTitle}</h2>
-    <div class="measure">{c.why.map((x) => <p>{x}</p>)}</div>
+    <div class="measure">{c.why.map((x) => <p>{x}</p>)}<p><a class="link" href={url(lang, 'knowhow')}>{t.home.processLink}</a></p></div>
   </section>
 
   <section class="wrap uses">

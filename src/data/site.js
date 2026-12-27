@@ -1,6 +1,7 @@
 // Business details and launch switches. Everything marked TODO must come from Ezer.
 export const site = {
   live: false, // set to true at launch: lets search engines index the site
+  slogan: 'From Malagasy Soul to the World',
   phone: '+261 34 94 536 52',
   hours: '08:30 – 16:30',
   address: 'Lgt n° 05, Cité Soavinandriana, Sambava, Madagascar',

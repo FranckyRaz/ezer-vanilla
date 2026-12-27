@@ -26,7 +26,7 @@ export const ui = {
       title: 'Notre savoir-faire', desc: 'Échaudage, étuvage, séchage, affinage, tri et conditionnement : comment Ezer prépare sa vanille dans la région SAVA.', lead: 'La qualité ne tient pas seulement à l’origine. Elle se construit à chaque étape, du séchage au conditionnement.',
       prepTitle: 'La préparation, en quatre temps', qualityTitle: 'Le tri et le contrôle', quality: 'Chaque gousse est observée avant d’être conditionnée. Nous composons ainsi des lots cohérents, adaptés aux exigences de chaque client.',
       criteriaTitle: 'Ce que nous vérifions', criteria: ['Aspect', 'Souplesse', 'Calibre', 'Taux d’humidité', 'Caractéristiques aromatiques'],
-      packTitle: 'Un conditionnement pensé pour le voyage', pack: 'Les gousses partent sous vide alimentaire hermétique. L’emballage protège le produit jusqu’à destination et facilite sa réception.', gallery: 'En images, dans la SAVA',
+      packTitle: 'Un conditionnement pensé pour le voyage', traceTitle: 'Une origine connue', trace: 'Nous nous approvisionnons au plus près des producteurs de la SAVA, pour proposer des produits traçables et adaptés aux exigences des marchés internationaux.', pack: 'Les gousses partent sous vide alimentaire hermétique. L’emballage protège le produit jusqu’à destination et facilite sa réception.', gallery: 'En images, dans la SAVA',
     },
     about: {
       title: 'À propos d’Ezer Vanilla', desc: 'Ezer Vanilla, entreprise malgache de la région SAVA, sélectionne, prépare et exporte une vanille Bourbon destinée aux professionnels.', lead: 'De la SAVA au monde, une vanille malgache préparée avec exigence.',
@@ -41,7 +41,7 @@ export const ui = {
     },
     legal: { title: 'Mentions légales et confidentialité', desc: 'Mentions légales et politique de confidentialité du site Ezer Vanilla.', pending: 'À compléter avant la mise en ligne', publisher: 'Éditeur du site', rows: ['Raison sociale', 'Forme juridique', 'NIF', 'STAT', 'RCS', 'Responsable de la publication', 'Hébergeur'], address: 'Adresse', phone: 'Téléphone', privacyTitle: 'Données personnelles', privacy: ['Le formulaire de devis recueille les informations que vous saisissez : nom, entreprise, coordonnées et détails de la demande. Elles servent uniquement à vous répondre.', 'Ce site n’utilise pas de cookies publicitaires ni d’outil de mesure d’audience.', 'Vous pouvez demander l’accès, la correction ou la suppression de vos données en nous contactant.'] },
     footer: 'Vanilles et épices de Madagascar, sélectionnées et préparées dans la région SAVA.', contact: 'Contact', explore: 'Explorer', notFound: ['Page introuvable', 'Cette page n’existe pas ou a été déplacée.', 'Retour à l’accueil'],
-    alt: { hero: 'Gousses de vanille noire sur une table en bois', sorting: 'Une employée souriante trie des gousses de vanille à l’atelier', bundle: 'Un employé rassemble des gousses en botte', team: 'L’équipe trie les gousses de vanille', green: 'Gousses de vanille vertes sur la plante', drying: 'Vanille étalée au soleil pour le séchage', drying2: 'Rouleaux de vanille sous couvertures dans la cour de séchage', measure: 'Mesure et préparation de gousses à la main', check: 'Calibrage de gousses de vanille', hands: 'Mise en botte de gousses de vanille', pollination: 'Pollinisation à la main d’une fleur de vanille', portrait: 'Un employé présente une botte de gousses' },
+    alt: { flower: 'Fleurs de vanille sur la liane', hero: 'Gousses de vanille noire sur une table en bois', sorting: 'Une employée souriante trie des gousses de vanille à l’atelier', bundle: 'Un employé rassemble des gousses en botte', team: 'L’équipe trie les gousses de vanille', green: 'Gousses de vanille vertes sur la plante', drying: 'Vanille étalée au soleil pour le séchage', drying2: 'Rouleaux de vanille sous couvertures dans la cour de séchage', measure: 'Mesure et préparation de gousses à la main', check: 'Calibrage de gousses de vanille', hands: 'Mise en botte de gousses de vanille', pollination: 'Pollinisation à la main d’une fleur de vanille', portrait: 'Un employé présente une botte de gousses' },
   },
   en: {
     skip: 'Skip to content', menu: 'Menu', close: 'Close', language: 'Language', onRequest: 'On request',
@@ -70,7 +70,7 @@ export const ui = {
       title: 'Our know-how', desc: 'Scalding, sweating, drying, conditioning, sorting and packing: how Ezer prepares its vanilla in the SAVA region.', lead: 'Quality is about more than origin. It is built at every stage, from drying to packing.',
       prepTitle: 'Preparation in four stages', qualityTitle: 'Sorting and checking', quality: 'Every pod is examined before packing. This lets us put together consistent lots suited to each customer’s requirements.',
       criteriaTitle: 'What we check', criteria: ['Appearance', 'Suppleness', 'Size', 'Moisture content', 'Aromatic character'],
-      packTitle: 'Packed for the journey', pack: 'Pods leave in airtight, food-grade vacuum packs. The packaging protects the product to its destination and makes it easy to receive.', gallery: 'In pictures, in SAVA',
+      packTitle: 'Packed for the journey', traceTitle: 'A known origin', trace: 'We source as close as possible to growers in SAVA, to offer traceable products suited to the requirements of international markets.', pack: 'Pods leave in airtight, food-grade vacuum packs. The packaging protects the product to its destination and makes it easy to receive.', gallery: 'In pictures, in SAVA',
     },
     about: {
       title: 'About Ezer Vanilla', desc: 'Ezer Vanilla is a Malagasy company in the SAVA region that selects, prepares and exports Bourbon vanilla for professionals.', lead: 'From SAVA to the world, Malagasy vanilla prepared with care.',
@@ -85,7 +85,7 @@ export const ui = {
     },
     legal: { title: 'Legal notice and privacy', desc: 'Legal notice and privacy policy for the Ezer Vanilla website.', pending: 'To be completed before launch', publisher: 'Site publisher', rows: ['Company name', 'Legal form', 'Tax number (NIF)', 'Statistics number (STAT)', 'Trade register (RCS)', 'Publication manager', 'Hosting provider'], address: 'Address', phone: 'Phone', privacyTitle: 'Personal data', privacy: ['The quote form collects the information you enter: name, company, contact details and request. We only use it to reply to you.', 'This site uses no advertising cookies and no audience measurement tool.', 'You can ask to access, correct or delete your data by contacting us.'] },
     footer: 'Vanilla and spices from Madagascar, selected and prepared in the SAVA region.', contact: 'Contact', explore: 'Explore', notFound: ['Page not found', 'This page does not exist or has moved.', 'Back to home'],
-    alt: { hero: 'Black vanilla pods on a wooden table', sorting: 'A smiling worker sorts vanilla pods in the workshop', bundle: 'A worker gathers pods into a bundle', team: 'The team sorting vanilla pods', green: 'Green vanilla pods on the plant', drying: 'Vanilla spread in the sun to dry', drying2: 'Vanilla rolled in blankets in the drying yard', measure: 'Measuring and preparing pods by hand', check: 'Grading vanilla pods by size', hands: 'Tying vanilla pods into bundles', pollination: 'Hand pollination of a vanilla flower', portrait: 'A worker holding a bundle of pods' },
+    alt: { flower: 'Vanilla flowers on the vine', hero: 'Black vanilla pods on a wooden table', sorting: 'A smiling worker sorts vanilla pods in the workshop', bundle: 'A worker gathers pods into a bundle', team: 'The team sorting vanilla pods', green: 'Green vanilla pods on the plant', drying: 'Vanilla spread in the sun to dry', drying2: 'Vanilla rolled in blankets in the drying yard', measure: 'Measuring and preparing pods by hand', check: 'Grading vanilla pods by size', hands: 'Tying vanilla pods into bundles', pollination: 'Hand pollination of a vanilla flower', portrait: 'A worker holding a bundle of pods' },
   },
   zh: {
     skip: '跳至内容', menu: '菜单', close: '关闭', language: '语言', onRequest: '请咨询',
@@ -114,7 +114,7 @@ export const ui = {
       title: '我们的工艺', desc: '杀青、发汗、干燥、陈化、分选与包装：了解 Ezer 在 SAVA 地区的香草加工工艺。', lead: '品质不仅取决于产地，更来自从干燥到包装的每一个步骤。',
       prepTitle: '四道加工工序', qualityTitle: '分选与检查', quality: '每根香草荚在包装前都经过检查，使各批次保持一致，并符合客户要求。',
       criteriaTitle: '检查项目', criteria: ['外观', '柔软度', '规格', '含水量', '香气特征'],
-      packTitle: '为长途运输而包装', pack: '香草荚采用食品级密封真空包装，在运输途中保护产品，也便于收货。', gallery: 'SAVA 产区影像',
+      packTitle: '为长途运输而包装', traceTitle: '来源可知', trace: '我们尽可能就近向 SAVA 地区的种植者采购，提供可追溯、符合国际市场要求的产品。', pack: '香草荚采用食品级密封真空包装，在运输途中保护产品，也便于收货。', gallery: 'SAVA 产区影像',
     },
     about: {
       title: '关于 Ezer Vanilla', desc: 'Ezer Vanilla 是位于 SAVA 地区的马达加斯加企业，为专业客户甄选、加工并出口波旁香草。', lead: '从 SAVA 走向世界，用心加工的马达加斯加香草。',
@@ -129,6 +129,6 @@ export const ui = {
     },
     legal: { title: '法律声明与隐私', desc: 'Ezer Vanilla 网站的法律声明与隐私政策。', pending: '上线前补充', publisher: '网站发布者', rows: ['公司名称', '法律形式', '税号 (NIF)', '统计编号 (STAT)', '商业登记号 (RCS)', '发布负责人', '托管服务商'], address: '地址', phone: '电话', privacyTitle: '个人信息', privacy: ['报价表单收集您填写的信息，包括姓名、公司、联系方式和需求内容，仅用于回复您。', '本网站不使用广告 Cookie，也不使用访问统计工具。', '您可以联系我们，要求查阅、更正或删除您的信息。'] },
     footer: '马达加斯加香草与香料，在 SAVA 地区甄选和加工。', contact: '联系方式', explore: '浏览', notFound: ['页面不存在', '该页面不存在或已移动。', '返回首页'],
-    alt: { hero: '木桌上的黑香草荚', sorting: '员工在工坊中微笑着分选香草荚', bundle: '员工将香草荚扎成束', team: '团队正在分选香草荚', green: '植株上的青香草荚', drying: '香草荚在阳光下晾晒', drying2: '晾晒场中用毯子卷起的香草荚', measure: '手工测量和处理香草荚', check: '按长度分级香草荚', hands: '将香草荚扎成束', pollination: '手工为香草花授粉', portrait: '员工手持一束香草荚' },
+    alt: { flower: '藤蔓上的香草花', hero: '木桌上的黑香草荚', sorting: '员工在工坊中微笑着分选香草荚', bundle: '员工将香草荚扎成束', team: '团队正在分选香草荚', green: '植株上的青香草荚', drying: '香草荚在阳光下晾晒', drying2: '晾晒场中用毯子卷起的香草荚', measure: '手工测量和处理香草荚', check: '按长度分级香草荚', hands: '将香草荚扎成束', pollination: '手工为香草花授粉', portrait: '员工手持一束香草荚' },
   },
 };
