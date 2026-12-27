@@ -45,7 +45,7 @@ const org = { '@context': 'https://schema.org', '@type': 'Organization', name: '
     <script is:inline set:html={reveal} />
     <script type="application/ld+json" is:inline set:html={JSON.stringify(org)} />
   </head>
-  <body>
+  <body data-print={['Ezer Vanilla', settings.phone, settings.email, settings.address].filter(Boolean).join(' · ')}>
     <a class="skip" href="#main">{t.buttons.skip}</a>
     <header class="top">
       <div class="wrap top-in">

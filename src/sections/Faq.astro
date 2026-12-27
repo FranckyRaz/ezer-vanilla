@@ -1,0 +1,10 @@
+---
+import { paragraphs, list } from '../lib/content.js';
+const { x } = Astro.props;
+---
+<section class="section">
+  <div class="wrap two">
+    <h2>{x.title}</h2>
+    <div class="faq">{list(x.items).filter((i) => i.question && i.answer).map((i) => <details><summary>{i.question}</summary>{paragraphs(i.answer).map((p) => <p>{p}</p>)}</details>)}</div>
+  </div>
+</section>

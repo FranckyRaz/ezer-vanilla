@@ -1,0 +1,36 @@
+---
+import { htmlLang, tr, list } from '../lib/content.js';
+const { s, x, lang } = Astro.props;
+const month = (m, style) => new Intl.DateTimeFormat(htmlLang[lang], { month: style, timeZone: 'UTC' }).format(new Date(Date.UTC(2026, m, 1)));
+const colours = ['#8aa045', '#5a6532', '#dda15e', '#5a371f'];
+const valid = (n) => Number.isInteger(n) && n >= 1 && n <= 12;
+const rows = list(s.periods).filter((p) => valid(p.from) && valid(p.to)).slice(0, 4)
+  .map((p, i) => ({ ...p, name: tr(p.name, lang), text: tr(p.description, lang), colour: colours[i], r: 208 - i * 27, length: ((p.to - p.from + 12) % 12) + 1 }));
+const at = (r, turn) => { const a = (turn - 0.25) * 2 * Math.PI; return `${(260 + r * Math.cos(a)).toFixed(1)} ${(260 + r * Math.sin(a)).toFixed(1)}`; };
+const arc = (r, from, n) => n >= 12
+  ? `M${at(r, 0)}A${r} ${r} 0 1 1 ${at(r, 0.5)}A${r} ${r} 0 1 1 ${at(r, 0)}`
+  : `M${at(r, (from - 1 + 0.12) / 12)}A${r} ${r} 0 ${n > 6 ? 1 : 0} 1 ${at(r, (from - 1 + n - 0.12) / 12)}`;
+---
+<section class="section cream">
+  <div class="wrap year" data-months={JSON.stringify([...Array(12).keys()].map((m) => month(m, 'long')))} data-lang={htmlLang[lang]}>
+    <div class="wheel">
+      <svg viewBox="0 0 520 520" aria-hidden="true">
+        {rows.map((p) => <circle class="ring" cx="260" cy="260" r={p.r} />)}
+        {rows.map((p) => <path class="period" d={arc(p.r, p.from, p.length)} stroke={p.colour} pathLength="1" />)}
+        <g class="hand"><path d={`M260 ${260 - 222}V${260 - 112}`} /></g>
+        {[...Array(12).keys()].map((m) => { const [cx, cy] = at(238, (m + 0.5) / 12).split(' '); return <text class="month" data-m={m} x={cx} y={+cy + 5} text-anchor="middle">{lang === 'zh' ? m + 1 : month(m, 'short').replace('.', '')}</text>; })}
+      </svg>
+      <p class="now" hidden><span>{x.now}</span><strong></strong></p>
+    </div>
+    <div>
+      <h2>{x.title}</h2>
+      {x.lead && <p class="measure">{x.lead}</p>}
+      <ul class="periods">{rows.map((p) => (
+        <li data-from={p.from} data-length={p.length} style={`--c:${p.colour}`}>
+          <h3>{p.name}</h3><span class="span">{p.length === 1 ? month(p.from - 1, 'long') : `${month(p.from - 1, 'long')} – ${month(p.to - 1, 'long')}`}</span>
+          {p.text && <p>{p.text}</p>}
+        </li>))}</ul>
+      {x.note && <p class="small">{x.note}</p>}
+    </div>
+  </div>
+</section>

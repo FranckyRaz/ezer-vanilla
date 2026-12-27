@@ -43,7 +43,9 @@ const whatsapp = (settings.whatsapp ?? '').replace(/\D/g, '');
   const status = document.querySelector<HTMLElement>('#status')!;
   const button = form.querySelector('button')!;
   const select = form.querySelector('select')!;
-  const wanted = new URLSearchParams(location.search).get('product');
+  const query = new URLSearchParams(location.search);
+  const wanted = query.get('product');
+  if (query.has('sample')) form.querySelector<HTMLInputElement>('[name=sample]')!.checked = true;
   if (wanted && [...select.options].some((o) => o.value === wanted)) select.value = wanted;
 
   form.addEventListener('submit', async (e) => {

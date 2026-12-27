@@ -1,0 +1,24 @@
+---
+import { paragraphs } from '../lib/content.js';
+import { outline, towns } from '../lib/madagascar.js';
+const { x } = Astro.props;
+---
+<section class="section green origin">
+  <div class="wrap origin-in">
+    <div class="prose">
+      <h2>{x.title}</h2>
+      {paragraphs(x.body).map((p) => <p>{p}</p>)}
+      <ol class="sava" aria-label="SAVA">{['Sambava', 'Antalaha', 'Vohémar', 'Andapa'].map((n) => <li>{n}</li>)}</ol>
+    </div>
+    <svg class="island" viewBox="0 0 430 650" role="img" aria-label={x.mapLabel || x.title}>
+      <path class="land" d={outline} />
+      <path class="coast" d={outline} pathLength="1" />
+      {towns.map((t) => { const left = t.name === 'Andapa'; return (
+        <g class:list={['town', { home: t.name === 'Sambava' }]}>
+          <circle class="halo" cx={t.x} cy={t.y} r="13" />
+          <circle cx={t.x} cy={t.y} r={t.name === 'Sambava' ? 6 : 4} />
+          <text x={t.x + (left ? -13 : t.name === 'Sambava' ? 22 : 15)} y={t.y + 6} text-anchor={left ? 'end' : 'start'}>{t.name}</text>
+        </g>); })}
+    </svg>
+  </div>
+</section>

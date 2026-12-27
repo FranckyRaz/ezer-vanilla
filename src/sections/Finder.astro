@@ -1,0 +1,19 @@
+---
+import Card from '../components/Card.astro';
+import { products, tr, list } from '../lib/content.js';
+const { s, x, lang } = Astro.props;
+const uses = list(s.uses)
+  .map((u) => ({ name: tr(u.name, lang), items: list(u.products).map((id) => products.find((p) => p.id === id)).filter(Boolean).slice(0, 3) }))
+  .filter((u) => u.name && u.items.length);
+---
+{uses.length > 0 && <section class="section finder">
+  <div class="wrap">
+    <div class="head"><h2>{x.title}</h2>{x.lead && <p>{x.lead}</p>}</div>
+    <div class="finder-in">
+      <div class="finder-list" role="group" aria-label={x.title}>{uses.map((u, i) => <button type="button" aria-pressed={i === 0 ? 'true' : 'false'}>{u.name}</button>)}</div>
+      <div class="finder-out" aria-live="polite">
+        {uses.map((u) => <div class="finder-set"><h3>{u.name}</h3><div class="grid three">{u.items.map((p) => <Card product={p} {lang} />)}</div></div>)}
+      </div>
+    </div>
+  </div>
+</section>}

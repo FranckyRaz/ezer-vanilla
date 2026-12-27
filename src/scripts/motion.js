@@ -84,7 +84,8 @@ const name = (card) => {
 };
 const cardFor = (address) => {
   const path = address && new URL(address).pathname;
-  return [...document.querySelectorAll('.card')].find((c) => c.pathname === path);
+  const cards = [...document.querySelectorAll('.card')].filter((c) => c.pathname === path && c.offsetParent);
+  return cards.find((c) => c.matches(':hover, :focus')) ?? cards[0];
 };
 const stage = () => document.querySelector('.stage');
 addEventListener('pageswap', (e) => {
@@ -93,3 +94,29 @@ addEventListener('pageswap', (e) => {
   if (card) { if (stage()) stage().style.viewTransitionName = 'none'; name(card); }
 });
 addEventListener('pageshow', () => { name(null); if (stage()) stage().style.viewTransitionName = ''; });
+
+// 4. "Find your vanilla": one use at a time.
+for (const f of document.querySelectorAll('.finder-in')) {
+  const buttons = [...f.querySelectorAll('button')], sets = [...f.querySelectorAll('.finder-set')];
+  const show = (n) => {
+    buttons.forEach((b, i) => b.setAttribute('aria-pressed', String(i === n)));
+    sets.forEach((s, i) => { s.hidden = i !== n; });
+  };
+  buttons.forEach((b, i) => b.addEventListener('click', () => show(i)));
+  f.classList.add('live');
+  show(0);
+}
+
+// 5. The calendar points at the current month.
+for (const year of document.querySelectorAll('.year')) {
+  const m = new Date().getMonth(), now = year.querySelector('.now');
+  now.hidden = false;
+  now.querySelector('strong').textContent = JSON.parse(year.dataset.months)[m];
+  year.querySelector('.hand').style.transform = `rotate(${(m + 0.5) * 30}deg)`;
+  year.querySelector(`.month[data-m="${m}"]`).classList.add('on');
+  year.classList.add('live');
+  year.querySelectorAll('.periods li').forEach((li) => {
+    li.classList.toggle('on', (m + 1 - li.dataset.from + 12) % 12 < +li.dataset.length);
+  });
+}
+document.querySelector('.print')?.addEventListener('click', () => print());

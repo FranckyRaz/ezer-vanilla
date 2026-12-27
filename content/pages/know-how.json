@@ -106,6 +106,87 @@
       }
     },
     {
+      "_block": "calendar",
+      "periods": [
+        {
+          "from": 10,
+          "to": 1,
+          "name": {
+            "fr": "Floraison",
+            "en": "Flowering",
+            "zh": "开花"
+          },
+          "description": {
+            "fr": "Chaque fleur ne s’ouvre qu’une journée et doit être pollinisée à la main.",
+            "en": "Each flower opens for a single day and has to be pollinated by hand.",
+            "zh": "每朵花只开一天，须人工授粉。"
+          }
+        },
+        {
+          "from": 7,
+          "to": 9,
+          "name": {
+            "fr": "Récolte",
+            "en": "Harvest",
+            "zh": "采收"
+          },
+          "description": {
+            "fr": "Les gousses vertes sont cueillies à maturité.",
+            "en": "The green pods are picked when ripe.",
+            "zh": "青荚成熟后采摘。"
+          }
+        },
+        {
+          "from": 7,
+          "to": 1,
+          "name": {
+            "fr": "Préparation",
+            "en": "Curing",
+            "zh": "加工"
+          },
+          "description": {
+            "fr": "Échaudage, étuvage, séchage et affinage se succèdent pendant plusieurs mois.",
+            "en": "Scalding, sweating, drying and conditioning follow over several months.",
+            "zh": "杀青、发汗、干燥和陈化历时数月。"
+          }
+        },
+        {
+          "from": 9,
+          "to": 12,
+          "name": {
+            "fr": "Ouverture des exportations",
+            "en": "Export season opens",
+            "zh": "出口季开启"
+          },
+          "description": {
+            "fr": "La date est fixée chaque année par les autorités.",
+            "en": "The date is set each year by the authorities.",
+            "zh": "具体日期每年由当局公布。"
+          }
+        }
+      ],
+      "text": {
+        "fr": {
+          "title": "Une année de vanille",
+          "lead": "Pour prévoir vos achats, voici le rythme de la vanille à Madagascar.",
+          "now": "En ce moment",
+          "note": "Périodes indicatives : elles changent selon la météo et les décisions officielles."
+        },
+        "en": {
+          "title": "A year of vanilla",
+          "lead": "To help you plan your purchases, here is how the vanilla year runs in Madagascar.",
+          "now": "Right now",
+          "note": "Approximate periods: they vary with the weather and official decisions."
+        },
+        "zh": {
+          "title": "香草的一年",
+          "lead": "了解马达加斯加香草的季节规律，便于安排采购。",
+          "now": "当前",
+          "note": "时间仅供参考，会因天气和官方决定而变化。"
+        }
+      }
+    },
+    {
       "_block": "text",
       "background": "cream",
       "imageSide": "left",

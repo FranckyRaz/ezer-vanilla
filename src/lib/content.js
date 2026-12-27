@@ -63,7 +63,10 @@ export const url = (lang, kind, id) => {
   const p = path(lang, kind, id) ?? path(lang, 'page', 'home');
   return base + (p && p + '/');
 };
-export const quoteUrl = (lang, product) => url(lang, 'page', 'contact') + (product ? `?product=${product}` : '');
+export const quoteUrl = (lang, product, sample) => {
+  const query = [product && `product=${product}`, sample && 'sample=1'].filter(Boolean).join('&');
+  return url(lang, 'page', 'contact') + (query && '?' + query);
+};
 
 export const allRoutes = () =>
   langs.flatMap((lang) => [

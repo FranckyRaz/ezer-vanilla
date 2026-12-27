@@ -30,13 +30,13 @@ const others = [1, 2, 3].map((n) => products[(i + n) % products.length]).filter(
       {(c.grade || c.kind) && <p class="kind">{c.grade && <strong>{c.grade}</strong>} {c.kind}</p>}
       {c.intro && <p class="lead">{c.intro}</p>}
       {list(p.facts).length > 0 && <dl class="facts">{list(p.facts).map((k) => <div><dt>{t.specs[k]}</dt><dd>{figure(p, k, lang) || t.product.onRequest}</dd></div>)}</dl>}
-      <p><a class="btn" href={quoteUrl(lang, id)}>{t.buttons.quote}</a></p>
+      <div class="row"><a class="btn" href={quoteUrl(lang, id)}>{t.buttons.quote}</a>{t.buttons.sample && <a class="btn line" href={quoteUrl(lang, id, true)}>{t.buttons.sample}</a>}</div>
     </div>
   </section>
 
   {rows.length > 0 && <section class="section cream">
     <div class="wrap sheet">
-      <h2>{t.product.sheet}</h2>
+      <div class="sheet-head"><h2>{t.product.sheet}</h2>{t.product.print && <button class="btn line print" type="button">{t.product.print}</button>}</div>
       <dl>{rows.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
     </div>
   </section>}

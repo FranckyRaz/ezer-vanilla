@@ -68,6 +68,98 @@
       }
     },
     {
+      "_block": "faq",
+      "text": {
+        "fr": {
+          "title": "Questions fréquentes",
+          "items": [
+            {
+              "question": "Quelle différence entre Gourmet, TK et Rouge ?",
+              "answer": "Surtout l’humidité. La Gourmet est la plus charnue et la plus souple, pour la pâtisserie et la gastronomie. La TK équilibre qualité et rendement. Les Rouges sont plus sèches et servent surtout à l’extraction et à la transformation."
+            },
+            {
+              "question": "Puis-je recevoir un échantillon ?",
+              "answer": "Oui, c’est possible. Cochez la case « Je souhaite recevoir un échantillon » dans le formulaire de devis."
+            },
+            {
+              "question": "Que faut-il indiquer pour un devis ?",
+              "answer": "Le produit, la quantité et le pays de livraison. Précisez aussi la taille des gousses si elle compte pour vous."
+            },
+            {
+              "question": "Comment conserver les gousses ?",
+              "answer": "Dans un endroit frais, sec et à l’abri de la lumière."
+            },
+            {
+              "question": "Comment la vanille est-elle emballée ?",
+              "answer": "Les gousses partent sous vide alimentaire hermétique, pour les protéger jusqu’à destination."
+            },
+            {
+              "question": "Vendez-vous aussi des épices ?",
+              "answer": "Oui. Dites-nous ce que vous cherchez : nous vous indiquerons les disponibilités."
+            }
+          ]
+        },
+        "en": {
+          "title": "Frequently asked questions",
+          "items": [
+            {
+              "question": "What is the difference between Gourmet, TK and Red vanilla?",
+              "answer": "Mainly the moisture. Gourmet is the plumpest and most supple, for pastry and fine cooking. TK balances quality and yield. Red vanillas are drier and mostly used for extraction and processing."
+            },
+            {
+              "question": "Can I get a sample?",
+              "answer": "Yes, it is possible. Tick the sample box in the quote form."
+            },
+            {
+              "question": "What do you need for a quote?",
+              "answer": "The product, the quantity and the delivery country. Add the pod length if it matters to you."
+            },
+            {
+              "question": "How should pods be stored?",
+              "answer": "In a cool, dry place away from light."
+            },
+            {
+              "question": "How is the vanilla packed?",
+              "answer": "Pods are shipped in airtight, food-grade vacuum packs that protect them until they arrive."
+            },
+            {
+              "question": "Do you sell spices too?",
+              "answer": "Yes. Tell us what you are looking for and we will let you know what is available."
+            }
+          ]
+        },
+        "zh": {
+          "title": "常见问题",
+          "items": [
+            {
+              "question": "美食级、TK 和红香草有何区别？",
+              "answer": "主要是含水量。美食级最饱满柔软，适合糕点与高级料理；TK 兼顾品质与出成率；红香草较干，主要用于萃取和加工。"
+            },
+            {
+              "question": "可以索取样品吗？",
+              "answer": "可以。请在询价表中勾选索取样品的选项。"
+            },
+            {
+              "question": "询价需要提供哪些信息？",
+              "answer": "产品、数量和收货国家。如对香草荚长度有要求，也请注明。"
+            },
+            {
+              "question": "香草荚如何保存？",
+              "answer": "请存放于阴凉、干燥、避光处。"
+            },
+            {
+              "question": "香草如何包装？",
+              "answer": "香草荚采用食品级密封真空包装，全程保护至目的地。"
+            },
+            {
+              "question": "你们也供应香料吗？",
+              "answer": "是的。请告诉我们您的需求，我们会告知供货情况。"
+            }
+          ]
+        }
+      }
+    },
+    {
       "_block": "cta"
     }
   ]

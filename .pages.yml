@@ -341,6 +341,74 @@ content:
                 fields:
                   - { name: label, label: Intitulé, type: string, localized: true }
                   - { name: value, label: Valeur, type: string }
+          - name: origin
+            label: Carte de Madagascar
+            fields:
+              - name: text
+                label: Textes
+                type: object
+                localized: true
+                fields:
+                  - { name: title, label: Titre, type: string }
+                  - { name: body, label: Texte, description: Laissez une ligne vide entre deux paragraphes., type: text }
+                  - { name: mapLabel, label: Description de la carte, type: string }
+          - name: finder
+            label: "« Que préparez-vous ? » : choix par usage"
+            fields:
+              - name: text
+                label: Textes
+                type: object
+                localized: true
+                fields:
+                  - { name: title, label: Titre, type: string }
+                  - { name: lead, label: Texte, type: text }
+              - name: uses
+                label: Usages
+                type: object
+                list: { collapsible: { summary: "Usage {index}" } }
+                fields:
+                  - { name: name, label: Usage, type: string, localized: true }
+                  - name: products
+                    label: Produits conseillés (trois au maximum)
+                    type: reference
+                    options: { collection: products, multiple: true, max: 3, value: "{basename}", label: "{primary}" }
+          - name: calendar
+            label: Calendrier de la vanille
+            fields:
+              - name: text
+                label: Textes
+                type: object
+                localized: true
+                fields:
+                  - { name: title, label: Titre, type: string }
+                  - { name: lead, label: Texte, type: text }
+                  - { name: now, label: "Texte « En ce moment »", type: string }
+                  - { name: note, label: Note, type: text }
+              - name: periods
+                label: Périodes (quatre au maximum)
+                type: object
+                list: { max: 4, collapsible: { summary: "Période {index}" } }
+                fields:
+                  - { name: name, label: Nom, type: string, localized: true }
+                  - { name: from, label: Premier mois (1 à 12), type: number, options: { min: 1, max: 12 } }
+                  - { name: to, label: Dernier mois (1 à 12), type: number, options: { min: 1, max: 12 } }
+                  - { name: description, label: Texte, type: text, localized: true }
+          - name: faq
+            label: Questions fréquentes
+            fields:
+              - name: text
+                label: Textes
+                type: object
+                localized: true
+                fields:
+                  - { name: title, label: Titre, type: string }
+                  - name: items
+                    label: Questions
+                    type: object
+                    list: { collapsible: { summary: "{question}" } }
+                    fields:
+                      - { name: question, label: Question, type: string }
+                      - { name: answer, label: Réponse, type: text }
           - name: cta
             label: Bandeau « Demander un devis »
             fields:
@@ -391,6 +459,7 @@ content:
           - { name: close, label: "Fermer", type: string }
           - { name: skip, label: "Aller au contenu", type: string }
           - { name: language, label: "Langue", type: string }
+          - { name: sample, label: "Demander un échantillon", type: string }
       - name: cta
         label: "Bandeau « Demander un devis »"
         type: object
@@ -421,6 +490,7 @@ content:
           - { name: product, label: "Produit", type: string }
           - { name: grade, label: "Qualité", type: string }
           - { name: best, label: "Idéal pour", type: string }
+          - { name: print, label: "Imprimer la fiche", type: string }
       - name: specs
         label: "Intitulés de la fiche technique"
         type: object

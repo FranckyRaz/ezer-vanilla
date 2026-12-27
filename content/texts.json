@@ -7,7 +7,8 @@
       "menu": "Menu",
       "close": "Fermer",
       "skip": "Aller au contenu",
-      "language": "Langue"
+      "language": "Langue",
+      "sample": "Demander un échantillon"
     },
     "cta": {
       "title": "Parlons de votre projet",
@@ -28,7 +29,8 @@
       "months": "{n} mois",
       "product": "Produit",
       "grade": "Qualité",
-      "best": "Idéal pour"
+      "best": "Idéal pour",
+      "print": "Imprimer la fiche"
     },
     "specs": {
       "composition": "Composition",
@@ -90,7 +92,8 @@
       "menu": "Menu",
       "close": "Close",
       "skip": "Skip to content",
-      "language": "Language"
+      "language": "Language",
+      "sample": "Request a sample"
     },
     "cta": {
       "title": "Let’s talk about your project",
@@ -111,7 +114,8 @@
       "months": "{n} months",
       "product": "Product",
       "grade": "Quality",
-      "best": "Best for"
+      "best": "Best for",
+      "print": "Print this sheet"
     },
     "specs": {
       "composition": "Composition",
@@ -173,7 +177,8 @@
       "menu": "菜单",
       "close": "关闭",
       "skip": "跳至内容",
-      "language": "语言"
+      "language": "语言",
+      "sample": "申请样品"
     },
     "cta": {
       "title": "聊聊您的项目",
@@ -194,7 +199,8 @@
       "months": "{n} 个月",
       "product": "产品",
       "grade": "等级",
-      "best": "适用于"
+      "best": "适用于",
+      "print": "打印产品资料"
     },
     "specs": {
       "composition": "成分",

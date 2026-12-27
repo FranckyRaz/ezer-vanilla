@@ -69,6 +69,8 @@ told that nothing was sent.
 - [ ] Confirm how TK is dried: the old page said both "in the shade" and "alternating sun and shade"
 - [ ] Audience measurement: the old site used Google Site Kit, the new one has none. If it is added, update the legal page
 - [ ] List of spices for sale
+- [ ] Confirm the vanilla calendar (periods come from public crop reports) and the products suggested for each use
+- [ ] Add minimum order, lead times and payment terms to the FAQ
 - [ ] Logo in vector format (current file is only 251 px wide)
 - [ ] Chinese texts reviewed by a native speaker
 - [ ] Redirect old addresses: `/en/home/` to `/en/`, `/en/contact-2/` to `/en/contact/`, and the old Chinese addresses to `/zh/...`

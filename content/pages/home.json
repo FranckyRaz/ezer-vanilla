@@ -90,6 +90,26 @@
       }
     },
     {
+      "_block": "origin",
+      "text": {
+        "fr": {
+          "title": "Quatre villes, une région : la SAVA",
+          "body": "Au nord-est de Madagascar, la SAVA porte les initiales de ses quatre villes. C’est le berceau de la vanille Bourbon.\n\nNous sommes installés à Sambava, au plus près des producteurs.",
+          "mapLabel": "Carte de Madagascar situant Sambava, Antalaha, Vohémar et Andapa au nord-est"
+        },
+        "en": {
+          "title": "Four towns, one region: SAVA",
+          "body": "In north-east Madagascar, SAVA takes its name from the initials of its four towns. It is the heartland of Bourbon vanilla.\n\nWe are based in Sambava, close to the growers.",
+          "mapLabel": "Map of Madagascar showing Sambava, Antalaha, Vohémar and Andapa in the north-east"
+        },
+        "zh": {
+          "title": "四城一区：SAVA",
+          "body": "SAVA 位于马达加斯加东北部，名称取自四座城镇的首字母，是波旁香草的重要产区。\n\n我们位于桑巴瓦（Sambava），紧邻种植者。",
+          "mapLabel": "马达加斯加地图，标出东北部的 Sambava、Antalaha、Vohémar 和 Andapa"
+        }
+      }
+    },
+    {
       "_block": "products",
       "large": 2,
       "text": {
@@ -107,6 +127,106 @@
           "title": "我们的香草",
           "lead": "整荚、提取用香草和加工产品，适用于烘焙、巧克力、餐饮和工业。",
           "note": "马达加斯加香料：我们也出口马达加斯加香料。请告诉我们您的需求，我们会告知供货情况。"
+        }
+      }
+    },
+    {
+      "_block": "finder",
+      "uses": [
+        {
+          "name": {
+            "fr": "Pâtisserie et desserts",
+            "en": "Pastry and desserts",
+            "zh": "糕点与甜品"
+          },
+          "products": [
+            "gourmet",
+            "pate",
+            "tk"
+          ]
+        },
+        {
+          "name": {
+            "fr": "Glaces et crèmes",
+            "en": "Ice cream and creams",
+            "zh": "冰淇淋与奶油"
+          },
+          "products": [
+            "gourmet",
+            "tk",
+            "caviar"
+          ]
+        },
+        {
+          "name": {
+            "fr": "Chocolat et confiserie",
+            "en": "Chocolate and confectionery",
+            "zh": "巧克力与糖果"
+          },
+          "products": [
+            "tk",
+            "caviar",
+            "poudre"
+          ]
+        },
+        {
+          "name": {
+            "fr": "Mélanges secs et boissons en poudre",
+            "en": "Dry mixes and powdered drinks",
+            "zh": "干粉预拌与冲调饮品"
+          },
+          "products": [
+            "poudre"
+          ]
+        },
+        {
+          "name": {
+            "fr": "Extraits et arômes",
+            "en": "Extracts and flavourings",
+            "zh": "萃取物与香精"
+          },
+          "products": [
+            "rouge-us",
+            "extraction",
+            "rouge-europe"
+          ]
+        },
+        {
+          "name": {
+            "fr": "Bières, infusions et spiritueux",
+            "en": "Beers, infusions and spirits",
+            "zh": "啤酒、茶饮与烈酒"
+          },
+          "products": [
+            "cuts",
+            "rouge-us",
+            "fendue"
+          ]
+        },
+        {
+          "name": {
+            "fr": "Cosmétique et parfumerie",
+            "en": "Cosmetics and perfumery",
+            "zh": "化妆品与香水"
+          },
+          "products": [
+            "extraction",
+            "caviar"
+          ]
+        }
+      ],
+      "text": {
+        "fr": {
+          "title": "Que préparez-vous ?",
+          "lead": "Choisissez votre usage : nous vous montrons les vanilles qui conviennent."
+        },
+        "en": {
+          "title": "What are you making?",
+          "lead": "Choose a use and see the vanillas that suit it."
+        },
+        "zh": {
+          "title": "您要制作什么？",
+          "lead": "选择用途，查看适合的香草产品。"
         }
       }
     },
