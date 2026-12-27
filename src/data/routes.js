@@ -19,8 +19,14 @@ const slugOf = (page, lang, id) => {
   return lang === 'fr' ? slug.fr : slug.en;
 };
 
-export const url = (lang, page, id) =>
-  '/' + [lang === 'fr' ? '' : lang, slugOf(page, lang, id)].filter(Boolean).map((s) => s + '/').join('');
+export const base = import.meta.env.BASE_URL.replace(/\/*$/, '/');
+
+export const path = (lang, page, id) => [lang === 'fr' ? '' : lang, slugOf(page, lang, id)].filter(Boolean).join('/');
+
+export const url = (lang, page, id) => {
+  const p = path(lang, page, id);
+  return base + (p && p + '/');
+};
 
 export const allRoutes = () =>
   langs.flatMap((lang) => [

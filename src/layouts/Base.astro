@@ -8,7 +8,7 @@ import { getImage } from 'astro:assets';
 import ogFile from '../assets/img/hero.jpg';
 import { ui } from '../data/ui.js';
 import { site } from '../data/site.js';
-import { langs, htmlLang, url } from '../data/routes.js';
+import { langs, htmlLang, base, url } from '../data/routes.js';
 const { lang, page, id, title, desc, notFound = false } = Astro.props;
 const t = ui[lang];
 const abs = (l) => new URL(url(l, page, id), Astro.site).href;
@@ -39,7 +39,7 @@ const org = { '@context': 'https://schema.org', '@type': 'Organization', name: '
     <meta property="og:description" content={desc} />
     <meta property="og:image" content={new URL(og.src, Astro.site).href} />
     <meta name="theme-color" content="#ffffff" />
-    <link rel="icon" href="/favicon.png" />
+    <link rel="icon" href={base + 'favicon.png'} />
     <script type="application/ld+json" is:inline set:html={JSON.stringify(org)} />
   </head>
   <body>

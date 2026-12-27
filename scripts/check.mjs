@@ -3,9 +3,11 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const root = 'dist';
+const base = (process.env.BASE_PATH || '').replace(/\/$/, '');
 const pages = fs.readdirSync(root, { recursive: true }).filter((f) => f.endsWith('.html'));
 const exists = (u) => {
-  const p = path.join(root, decodeURI(u.split(/[?#]/)[0]));
+  if (!u.startsWith(base + '/')) return false;
+  const p = path.join(root, decodeURI(u.slice(base.length).split(/[?#]/)[0]));
   return fs.existsSync(p.endsWith('/') ? p + 'index.html' : p);
 };
 const errors = [];

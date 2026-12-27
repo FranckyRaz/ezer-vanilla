@@ -14,6 +14,12 @@ npm run build    # production site in dist/
 npm run check    # after a build: checks internal links, images and headings
 ```
 
+## Online preview (GitHub Pages)
+
+`.github/workflows/pages.yml` publishes a preview after every push. It is skipped until
+Pages is turned on: Settings > Pages > Source > **GitHub Actions**. Then start it once from
+Actions > Preview site > Run workflow. The preview is public to anyone who has the link.
+
 ## Where to edit
 
 | What | File |
