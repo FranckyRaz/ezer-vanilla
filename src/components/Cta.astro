@@ -5,8 +5,9 @@ const { lang, product } = Astro.props;
 const t = texts(lang);
 ---
 <section class="cta">
+  <canvas class="seeds" aria-hidden="true"></canvas>
   <div class="wrap cta-in">
-    <div>
+    <div class="cta-text">
       <h2>{t.cta.title}</h2>
       <p>{t.cta.body}</p>
       <a class="btn brown" href={quoteUrl(lang, product)}>{t.buttons.quote}</a>

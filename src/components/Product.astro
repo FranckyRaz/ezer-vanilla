@@ -18,7 +18,7 @@ const others = [1, 2, 3].map((n) => products[(i + n) % products.length]).filter(
   <section class="wrap product">
     <div class="gallery">
       <div class="stage">
-        {images.map((n, k) => <div class:list={['shot', { on: k === 0 }]}><Img src={n} alt={`${c.name}, ${k + 1}`} sizes="(max-width: 900px) 100vw, 620px" eager={k === 0} /></div>)}
+        {images.map((n, k) => <div class:list={['shot', { on: k === 0 }]}><Img src={n} alt={`${c.name}, ${k + 1}`} sizes="(max-width: 900px) 100vw, 680px" eager={k === 0} /></div>)}
       </div>
       {images.length > 1 && <div class="thumbs">
         {images.map((n, k) => <button type="button" aria-label={`${t.product.photo} ${k + 1}`} aria-pressed={k === 0 ? 'true' : 'false'}><Img src={n} widths={[200]} sizes="84px" /></button>)}

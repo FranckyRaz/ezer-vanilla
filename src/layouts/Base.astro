@@ -3,6 +3,7 @@ import '@fontsource/abhaya-libre/latin-500.css';
 import '@fontsource/abhaya-libre/latin-600.css';
 import '@fontsource-variable/open-sans/index.css';
 import '../styles/global.css';
+import reveal from '../scripts/reveal.js?raw';
 import Img from '../components/Img.astro';
 import { getImage } from 'astro:assets';
 import ogFile from '../assets/img/hero.jpg';
@@ -41,6 +42,7 @@ const org = { '@context': 'https://schema.org', '@type': 'Organization', name: '
     <meta property="og:image" content={new URL(og.src, Astro.site).href} />
     <meta name="theme-color" content="#ffffff" />
     <link rel="icon" href={base + 'favicon.png'} />
+    <script is:inline set:html={reveal} />
     <script type="application/ld+json" is:inline set:html={JSON.stringify(org)} />
   </head>
   <body>
@@ -62,11 +64,11 @@ const org = { '@context': 'https://schema.org', '@type': 'Organization', name: '
     </header>
     <main id="main"><slot /></main>
     <footer class="foot">
+      {settings.slogan && <p class="wrap foot-slogan">{settings.slogan}</p>}
       <div class="wrap foot-in">
         <div>
           <Img src={settings.logo} alt="Ezer Vanilla" widths={[251]} sizes="110px" class="foot-logo" />
           <p>{t.footer.tagline}</p>
-          {settings.slogan && <p class="slogan">{settings.slogan}</p>}
         </div>
         <div>
           <h2>{t.footer.explore}</h2>
@@ -89,6 +91,7 @@ const org = { '@context': 'https://schema.org', '@type': 'Organization', name: '
       </div>
     </footer>
     <script>
+      import '../scripts/motion.js';
       const b = document.querySelector<HTMLButtonElement>('.burger')!;
       const set = (open: boolean) => {
         b.setAttribute('aria-expanded', String(open));

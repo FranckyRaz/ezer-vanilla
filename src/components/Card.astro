@@ -3,9 +3,14 @@ import Img from './Img.astro';
 import { texts, productText, url, list } from '../lib/content.js';
 const { product, lang, big = false } = Astro.props;
 const p = productText(product, lang);
+const [first, second] = list(product.images);
+const sizes = big ? '(max-width: 640px) 40vw, 600px' : '(max-width: 640px) 40vw, 400px';
 ---
 <a class:list={['card', { big }]} href={url(lang, 'product', product.id)}>
-  <Img src={list(product.images)[0]} alt="" sizes={big ? '(max-width: 760px) 40vw, 600px' : '(max-width: 760px) 40vw, 300px'} />
+  <span class="card-photo">
+    <Img src={first} alt="" {sizes} />
+    {second && <span class="card-alt"><Img src={second} alt="" {sizes} /></span>}
+  </span>
   <span class="card-body">
     <h3>{p.name}</h3>
     <span class="card-text">{p.short}</span>
