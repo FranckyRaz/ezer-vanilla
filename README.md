@@ -16,9 +16,10 @@ npm run check    # after a build: checks internal links, images and headings
 
 ## Online preview (GitHub Pages)
 
-`.github/workflows/pages.yml` publishes a preview after every push. It is skipped until
-Pages is turned on: Settings > Pages > Source > **GitHub Actions**. Then start it once from
-Actions > Preview site > Run workflow. The preview is public to anyone who has the link.
+<https://franckyraz.github.io/ezer-vanilla/>
+
+`.github/workflows/pages.yml` updates it after every push. It is public to anyone who has the
+link, and hidden from search engines.
 
 ## Where to edit
 
