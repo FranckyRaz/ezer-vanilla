@@ -1,14 +1,14 @@
 ---
 import Base from '../layouts/Base.astro';
-import { ui } from '../data/ui.js';
-import { langs, htmlLang, url } from '../data/routes.js';
+import { texts, langs, htmlLang, url } from '../lib/content.js';
+const fr = texts('fr').notFound;
 ---
-<Base lang="fr" page="home" title={ui.fr.notFound[0]} desc={ui.fr.notFound[1]} notFound>
+<Base lang="fr" kind="page" id="home" title={fr.title} desc={fr.body} notFound>
   <div class="wrap section lost">
     {langs.map((l, i) => {
-      const [a, b, c] = ui[l].notFound;
+      const t = texts(l).notFound;
       const H = i ? 'h2' : 'h1';
-      return <div lang={htmlLang[l]}><H>{a}</H><p>{b}</p><a class="link" href={url(l, 'home')}>{c}</a></div>;
+      return <div lang={htmlLang[l]}><H>{t.title}</H><p>{t.body}</p><a class="link" href={url(l, 'page', 'home')}>{t.back}</a></div>;
     })}
   </div>
 </Base>

@@ -1,0 +1,29 @@
+---
+// A page is a title plus the sections chosen in the editor, in their order.
+import Base from '../layouts/Base.astro';
+import Cta from './Cta.astro';
+import Hero from '../sections/Hero.astro';
+import Text from '../sections/Text.astro';
+import Products from '../sections/Products.astro';
+import Steps from '../sections/Steps.astro';
+import Points from '../sections/Points.astro';
+import Promise from '../sections/Promise.astro';
+import Photo from '../sections/Photo.astro';
+import Gallery from '../sections/Gallery.astro';
+import Catalogue from '../sections/Catalogue.astro';
+import Comparison from '../sections/Comparison.astro';
+import QuoteForm from '../sections/QuoteForm.astro';
+import LegalDetails from '../sections/LegalDetails.astro';
+import { pages, tr, list } from '../lib/content.js';
+const { lang, id } = Astro.props;
+const page = pages.find((p) => p.id === id);
+const t = tr(page.text, lang) || {};
+const title = t.title || id;
+const kinds = { hero: Hero, text: Text, products: Products, steps: Steps, points: Points, promise: Promise, photo: Photo, gallery: Gallery, catalogue: Catalogue, comparison: Comparison, quoteForm: QuoteForm, legalDetails: LegalDetails, cta: Cta };
+const sections = list(page.sections).filter((s) => kinds[s._block]);
+const hasHero = sections[0]?._block === 'hero';
+---
+<Base {lang} kind="page" {id} {title} desc={t.description || t.lead || ''}>
+  {!hasHero && <section class="wrap page-head"><h1>{title}</h1>{t.lead && <p>{t.lead}</p>}</section>}
+  {sections.map((s, i) => { const Section = kinds[s._block]; return <Section {s} x={tr(s.text, lang) || {}} {lang} title={hasHero && i === 0 ? title : undefined} />; })}
+</Base>

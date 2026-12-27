@@ -1,0 +1,112 @@
+{
+  "visible": true,
+  "menu": true,
+  "position": 40,
+  "address": {
+    "fr": "a-propos",
+    "en": "about",
+    "zh": "about"
+  },
+  "text": {
+    "fr": {
+      "menu": "À propos",
+      "title": "À propos d’Ezer Vanilla",
+      "lead": "De la SAVA au monde, une vanille malgache préparée avec exigence.",
+      "description": "Ezer Vanilla, entreprise malgache de la région SAVA, sélectionne, prépare et exporte une vanille Bourbon destinée aux professionnels."
+    },
+    "en": {
+      "menu": "About",
+      "title": "About Ezer Vanilla",
+      "lead": "From SAVA to the world, Malagasy vanilla prepared with care.",
+      "description": "Ezer Vanilla is a Malagasy company in the SAVA region that selects, prepares and exports Bourbon vanilla for professionals."
+    },
+    "zh": {
+      "menu": "关于我们",
+      "title": "关于 Ezer Vanilla",
+      "lead": "从 SAVA 走向世界，用心加工的马达加斯加香草。",
+      "description": "Ezer Vanilla 是位于 SAVA 地区的马达加斯加企业，为专业客户甄选、加工并出口波旁香草。"
+    }
+  },
+  "sections": [
+    {
+      "_block": "photo",
+      "image": "/src/assets/img/sechage-3.jpg",
+      "alt": {
+        "fr": "Vanille étalée au soleil pour le séchage",
+        "en": "Vanilla spread in the sun to dry",
+        "zh": "香草荚在阳光下晾晒"
+      }
+    },
+    {
+      "_block": "text",
+      "background": "white",
+      "imageSide": "left",
+      "images": [
+        {
+          "image": "/src/assets/img/atelier-portrait.jpg",
+          "alt": {
+            "fr": "Un employé présente une botte de gousses",
+            "en": "A worker holding a bundle of pods",
+            "zh": "员工手持一束香草荚"
+          }
+        }
+      ],
+      "link": "know-how",
+      "text": {
+        "fr": {
+          "title": "Qui sommes-nous ?",
+          "body": "Née au cœur de la SAVA, berceau mondial de la vanille Bourbon, Ezer Vanilla valorise un savoir-faire ancré dans le terroir malgache.\n\nNous sélectionnons des vanilles pour les professionnels de l’agroalimentaire, de la pâtisserie, de la chocolaterie et de la cosmétique. Du tri au conditionnement, chaque étape vise à préserver les arômes et l’authenticité du produit.\n\nNous nous approvisionnons au plus près des producteurs, pour mieux connaître l’origine de nos lots et contribuer à la valorisation du terroir.",
+          "linkLabel": "Découvrir notre savoir-faire"
+        },
+        "en": {
+          "title": "Who we are",
+          "body": "Born in the heart of SAVA, the world’s home of Bourbon vanilla, Ezer Vanilla builds on know-how rooted in Madagascar.\n\nWe select vanilla for professionals in food manufacturing, pastry, chocolate and cosmetics. From sorting to packing, every step aims to preserve the product’s aroma and authenticity.\n\nWe source as close to the growers as possible, so we know where our lots come from and help local producers gain recognition.",
+          "linkLabel": "Discover our know-how"
+        },
+        "zh": {
+          "title": "我们是谁",
+          "body": "Ezer Vanilla 诞生于世界波旁香草的故乡 SAVA，传承扎根于马达加斯加风土的工艺。\n\n我们为食品工业、烘焙、巧克力和化妆品行业的专业客户甄选香草。从分选到包装，每一步都力求保留产品的香气与本真。\n\n我们尽可能就近向种植者采购，了解每批产品的来源，并助力当地产区获得认可。",
+          "linkLabel": "了解我们的工艺"
+        }
+      }
+    },
+    {
+      "_block": "promise",
+      "text": {
+        "fr": {
+          "title": "Notre engagement",
+          "statement": "Avant de quitter Madagascar, chaque lot doit être digne du nom qu’il porte.",
+          "bullets": [
+            "Une vanille qui valorise vos créations.",
+            "Des lots sélectionnés pour limiter les mauvaises surprises à réception.",
+            "Une relation directe, pour décider plus vite.",
+            "Un partenaire qui comprend vos exigences."
+          ]
+        },
+        "en": {
+          "title": "Our commitment",
+          "statement": "Before it leaves Madagascar, every lot must be worthy of the name it carries.",
+          "bullets": [
+            "Vanilla that lifts your creations.",
+            "Lots selected to avoid bad surprises on arrival.",
+            "A direct relationship, for faster decisions.",
+            "A partner who understands your requirements."
+          ]
+        },
+        "zh": {
+          "title": "我们的承诺",
+          "statement": "离开马达加斯加之前，每一批产品都必须无愧于它的名字。",
+          "bullets": [
+            "为您的作品增添价值的香草。",
+            "严格选批，减少收货时的意外。",
+            "直接沟通，决策更快。",
+            "理解您要求的合作伙伴。"
+          ]
+        }
+      }
+    },
+    {
+      "_block": "cta"
+    }
+  ]
+}

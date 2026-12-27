@@ -1,0 +1,6 @@
+---
+import Img from '../components/Img.astro';
+import { tr } from '../lib/content.js';
+const { s, lang } = Astro.props;
+---
+<div class="wrap"><Img src={s.image} alt={tr(s.alt, lang)} widths={[700, 1100, 1448]} class="wide" /></div>

@@ -1,0 +1,12 @@
+---
+import Card from '../components/Card.astro';
+import { texts, products, quoteUrl } from '../lib/content.js';
+const { s, x, lang } = Astro.props;
+---
+<section class="section cream">
+  <div class="wrap">
+    <div class="head"><h2>{x.title}</h2>{x.lead && <p>{x.lead}</p>}</div>
+    <div class="grid">{products.map((p, i) => <Card product={p} {lang} big={i < (s.large ?? 0)} />)}</div>
+    {x.note && <p class="note">{x.note} <a class="link" href={quoteUrl(lang, 'spices')}>{texts(lang).buttons.quote}</a></p>}
+  </div>
+</section>

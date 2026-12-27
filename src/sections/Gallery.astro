@@ -1,0 +1,9 @@
+---
+import Img from '../components/Img.astro';
+import { tr, list } from '../lib/content.js';
+const { s, x, lang } = Astro.props;
+---
+<section class="section wrap">
+  {x.title && <h2>{x.title}</h2>}
+  <div class="photos">{list(s.images).map((i) => <Img src={i.image} alt={tr(i.alt, lang)} sizes="(max-width: 760px) 50vw, 400px" />)}</div>
+</section>

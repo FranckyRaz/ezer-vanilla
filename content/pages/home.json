@@ -1,0 +1,263 @@
+{
+  "visible": true,
+  "menu": false,
+  "position": 10,
+  "address": {
+    "fr": "",
+    "en": "",
+    "zh": ""
+  },
+  "text": {
+    "fr": {
+      "menu": "",
+      "title": "Exportateur de vanille de Madagascar",
+      "description": "Ezer Vanilla sélectionne et exporte des vanilles et épices de Madagascar pour les professionnels. Devis et échantillons sur demande."
+    },
+    "en": {
+      "menu": "",
+      "title": "Madagascar vanilla exporter",
+      "description": "Ezer Vanilla selects and exports vanilla and spices from Madagascar for professionals. Quotes and samples on request."
+    },
+    "zh": {
+      "menu": "",
+      "title": "马达加斯加香草出口商",
+      "description": "Ezer Vanilla 为专业客户甄选并出口马达加斯加香草和香料，可索取报价和样品。"
+    }
+  },
+  "sections": [
+    {
+      "_block": "hero",
+      "image": "/src/assets/img/hero.jpg",
+      "alt": {
+        "fr": "Gousses de vanille noire sur une table en bois",
+        "en": "Black vanilla pods on a wooden table",
+        "zh": "木桌上的黑香草荚"
+      },
+      "text": {
+        "fr": {
+          "title": "Vanille et épices, l’essence de Madagascar",
+          "lead": "Ezer Vanilla sélectionne, prépare et exporte des vanilles et épices de Madagascar pour les professionnels en quête de qualité et de caractère."
+        },
+        "en": {
+          "title": "Vanilla and spices, the essence of Madagascar",
+          "lead": "Ezer Vanilla selects, prepares and exports vanilla and spices from Madagascar for professionals who want quality and character."
+        },
+        "zh": {
+          "title": "香草与香料，马达加斯加的精华",
+          "lead": "Ezer Vanilla 甄选、加工并出口马达加斯加香草和香料，服务于追求品质与特色的专业客户。"
+        }
+      }
+    },
+    {
+      "_block": "text",
+      "background": "white",
+      "imageSide": "left",
+      "images": [
+        {
+          "image": "/src/assets/img/atelier-tri.jpg",
+          "alt": {
+            "fr": "Une employée souriante trie des gousses de vanille à l’atelier",
+            "en": "A smiling worker sorts vanilla pods in the workshop",
+            "zh": "员工在工坊中微笑着分选香草荚"
+          }
+        },
+        {
+          "image": "/src/assets/img/vanille-verte.jpg",
+          "alt": {
+            "fr": "Gousses de vanille vertes sur la plante",
+            "en": "Green vanilla pods on the plant",
+            "zh": "植株上的青香草荚"
+          }
+        }
+      ],
+      "link": "about",
+      "text": {
+        "fr": {
+          "title": "Au cœur de la région SAVA",
+          "body": "Ezer Vanilla est une entreprise malgache spécialisée dans la sélection, la préparation et l’exportation de vanille Bourbon et d’épices.\n\nNous sommes implantés dans la SAVA, berceau de la vanille Bourbon, et travaillons en étroite collaboration avec des producteurs locaux. Nous accompagnons artisans, industriels, distributeurs et grossistes.",
+          "linkLabel": "En savoir plus sur Ezer"
+        },
+        "en": {
+          "title": "In the heart of the SAVA region",
+          "body": "Ezer Vanilla is a Malagasy company specialising in the selection, preparation and export of Bourbon vanilla and spices.\n\nWe are based in SAVA, the home of Bourbon vanilla, and work closely with local growers. We supply artisans, manufacturers, distributors and wholesalers.",
+          "linkLabel": "More about Ezer"
+        },
+        "zh": {
+          "title": "扎根 SAVA 产区",
+          "body": "Ezer Vanilla 是一家马达加斯加企业，专注于波旁香草和香料的甄选、加工与出口。\n\n我们位于波旁香草的故乡 SAVA 地区，与当地种植者密切合作，服务于手工作坊、制造商、分销商和批发商。",
+          "linkLabel": "进一步了解 Ezer"
+        }
+      }
+    },
+    {
+      "_block": "products",
+      "large": 2,
+      "text": {
+        "fr": {
+          "title": "Nos vanilles",
+          "lead": "Gousses entières, vanilles d’extraction et produits transformés, pour la pâtisserie, la chocolaterie, la gastronomie et l’industrie.",
+          "note": "Épices de Madagascar. Nous exportons aussi des épices de Madagascar. Dites-nous ce que vous cherchez : nous vous indiquerons les disponibilités."
+        },
+        "en": {
+          "title": "Our vanillas",
+          "lead": "Whole pods, extraction vanilla and processed products for pastry, chocolate, fine cooking and industry.",
+          "note": "Spices from Madagascar. We also export spices from Madagascar. Tell us what you are looking for and we will let you know what is available."
+        },
+        "zh": {
+          "title": "我们的香草",
+          "lead": "整荚、提取用香草和加工产品，适用于烘焙、巧克力、餐饮和工业。",
+          "note": "马达加斯加香料：我们也出口马达加斯加香料。请告诉我们您的需求，我们会告知供货情况。"
+        }
+      }
+    },
+    {
+      "_block": "steps",
+      "image": "/src/assets/img/atelier-calibrage.jpg",
+      "alt": {
+        "fr": "Mesure et préparation de gousses à la main",
+        "en": "Measuring and preparing pods by hand",
+        "zh": "手工测量和处理香草荚"
+      },
+      "link": "know-how",
+      "text": {
+        "fr": {
+          "title": "De la gousse verte au colis",
+          "items": [
+            {
+              "title": "Échaudage",
+              "description": "Un bain d’eau chaude contrôlé arrête la végétation de la gousse."
+            },
+            {
+              "title": "Étuvage",
+              "description": "Les gousses transpirent lentement en caisses de bois, sous des couvertures de laine."
+            },
+            {
+              "title": "Séchage",
+              "description": "Des semaines en alternance entre soleil du matin et ombre ventilée."
+            },
+            {
+              "title": "Affinage",
+              "description": "La maturation en caisses de bois développe pleinement les arômes."
+            }
+          ],
+          "linkLabel": "Découvrir notre savoir-faire"
+        },
+        "en": {
+          "title": "From green pod to parcel",
+          "items": [
+            {
+              "title": "Scalding",
+              "description": "A controlled hot-water bath stops the pod from growing."
+            },
+            {
+              "title": "Sweating",
+              "description": "The pods sweat slowly in wooden boxes, under woollen blankets."
+            },
+            {
+              "title": "Drying",
+              "description": "Weeks of alternating between morning sun and ventilated shade."
+            },
+            {
+              "title": "Conditioning",
+              "description": "Maturing in wooden boxes brings out the full aroma."
+            }
+          ],
+          "linkLabel": "Discover our know-how"
+        },
+        "zh": {
+          "title": "从青荚到成品",
+          "items": [
+            {
+              "title": "杀青",
+              "description": "以控温热水浸烫，使香草荚停止生长。"
+            },
+            {
+              "title": "发汗",
+              "description": "香草荚置于木箱中，覆盖羊毛毯缓慢发汗。"
+            },
+            {
+              "title": "干燥",
+              "description": "数周内交替进行晨间日晒和通风阴干。"
+            },
+            {
+              "title": "陈化",
+              "description": "在木箱中熟成，使香气充分展现。"
+            }
+          ],
+          "linkLabel": "了解我们的工艺"
+        }
+      }
+    },
+    {
+      "_block": "points",
+      "text": {
+        "fr": {
+          "title": "Un partenaire, pas seulement un fournisseur",
+          "items": [
+            {
+              "title": "Des lots homogènes",
+              "description": "Chaque gousse est triée selon son aspect, sa souplesse, son calibre et son humidité."
+            },
+            {
+              "title": "Une relation directe",
+              "description": "Vous échangez avec nous à Madagascar, sans intermédiaire inutile."
+            },
+            {
+              "title": "Une offre adaptée",
+              "description": "Petites structures ou volumes réguliers : nous partons de votre besoin."
+            },
+            {
+              "title": "Un échantillon possible",
+              "description": "Vous pouvez juger la qualité avant de commander."
+            }
+          ]
+        },
+        "en": {
+          "title": "A partner, not just a supplier",
+          "items": [
+            {
+              "title": "Consistent lots",
+              "description": "Every pod is sorted by appearance, suppleness, size and moisture."
+            },
+            {
+              "title": "A direct relationship",
+              "description": "You deal with us in Madagascar, with no needless middlemen."
+            },
+            {
+              "title": "An offer that fits",
+              "description": "Small business or regular volumes: we start from what you need."
+            },
+            {
+              "title": "Samples available",
+              "description": "You can judge the quality before you order."
+            }
+          ]
+        },
+        "zh": {
+          "title": "不只是供应商，更是合作伙伴",
+          "items": [
+            {
+              "title": "批次稳定",
+              "description": "每根香草荚都按外观、柔软度、规格和含水量分选。"
+            },
+            {
+              "title": "直接沟通",
+              "description": "您直接与马达加斯加的我们联系，减少不必要的中间环节。"
+            },
+            {
+              "title": "按需供应",
+              "description": "无论小批量还是长期采购，我们都从您的需求出发。"
+            },
+            {
+              "title": "可提供样品",
+              "description": "下单前即可评估品质。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "_block": "cta"
+    }
+  ]
+}

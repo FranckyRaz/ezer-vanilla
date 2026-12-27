@@ -1,0 +1,116 @@
+{
+  "visible": true,
+  "position": 50,
+  "family": "pods",
+  "address": {
+    "fr": "vanille-fendue",
+    "en": "split-vanilla",
+    "zh": "split-vanilla"
+  },
+  "images": [
+    "/src/assets/img/fendue.jpg"
+  ],
+  "figures": {},
+  "facts": [
+    "moisture",
+    "length",
+    "vanillin"
+  ],
+  "text": {
+    "fr": {
+      "name": "Vanille Fendue",
+      "grade": "Fendue",
+      "kind": "Gousse ouverte dans sa longueur",
+      "short": "Gousses ouvertes dans leur longueur, pour l’infusion et la transformation.",
+      "intro": "Des gousses ouvertes dans leur longueur, pour les usages où l’arôme compte plus que l’apparence.",
+      "origin": "Madagascar",
+      "whyTitle": "L’arôme avant l’apparence.",
+      "why": "Une gousse fendue ne convient pas à la présentation en vitrine, mais elle s’infuse et se broie très bien.\n\nContactez-nous pour connaître les caractéristiques du lot disponible et recevoir un échantillon.",
+      "usesTitle": "Pour infuser et transformer.",
+      "audience": [
+        "Fabricants d’extraits",
+        "Ateliers de transformation",
+        "Pâtisseries"
+      ],
+      "shelfText": "Sur demande",
+      "packaging": "Sur demande"
+    },
+    "en": {
+      "name": "Split Vanilla",
+      "grade": "Split",
+      "kind": "Pod open along its length",
+      "short": "Pods open along their length, for infusion and processing.",
+      "intro": "Pods open along their length, for uses where aroma matters more than appearance.",
+      "origin": "Madagascar",
+      "whyTitle": "Aroma before appearance.",
+      "why": "A split pod is not made for display, but it infuses and grinds very well.\n\nContact us for the specifications of the available lot and to receive a sample.",
+      "usesTitle": "For infusing and processing.",
+      "audience": [
+        "Extract makers",
+        "Processing facilities",
+        "Pastry shops"
+      ],
+      "shelfText": "On request",
+      "packaging": "On request"
+    },
+    "zh": {
+      "name": "开裂香草荚",
+      "grade": "开裂",
+      "kind": "荚体沿长度方向开裂",
+      "short": "沿长度方向开裂的香草荚，适合浸泡和加工。",
+      "intro": "沿长度方向开裂的香草荚，适合重香气而非外观的用途。",
+      "origin": "马达加斯加",
+      "whyTitle": "香气优先于外观。",
+      "why": "开裂的香草荚不适合陈列展示，但非常适合浸泡和研磨。\n\n欢迎联系我们，了解现有批次的规格并索取样品。",
+      "usesTitle": "适合浸泡与加工。",
+      "audience": [
+        "提取物制造商",
+        "加工车间",
+        "甜品店"
+      ],
+      "shelfText": "请咨询",
+      "packaging": "请咨询"
+    }
+  },
+  "uses": [
+    {
+      "image": "/src/assets/img/use-extrait.jpg",
+      "title": {
+        "fr": "Extraits",
+        "en": "Extracts",
+        "zh": "提取物"
+      },
+      "description": {
+        "fr": "Macération et préparation d’extraits.",
+        "en": "Maceration and extract preparation.",
+        "zh": "浸渍与提取物制备。"
+      }
+    },
+    {
+      "image": "/src/assets/img/use-infusion.jpg",
+      "title": {
+        "fr": "Infusions",
+        "en": "Infusions",
+        "zh": "浸泡"
+      },
+      "description": {
+        "fr": "Laits, crèmes et sirops.",
+        "en": "Milk, creams and syrups.",
+        "zh": "牛奶、奶油和糖浆。"
+      }
+    },
+    {
+      "image": "/src/assets/img/use-broyage.jpg",
+      "title": {
+        "fr": "Broyage",
+        "en": "Grinding",
+        "zh": "研磨"
+      },
+      "description": {
+        "fr": "Poudres et mélanges.",
+        "en": "Powders and blends.",
+        "zh": "粉末和混合料。"
+      }
+    }
+  ]
+}

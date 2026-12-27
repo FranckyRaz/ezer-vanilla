@@ -1,0 +1,18 @@
+---
+import Img from '../components/Img.astro';
+import { texts, tr, url, quoteUrl } from '../lib/content.js';
+const { s, x, lang, title } = Astro.props;
+const H = title ? 'h1' : 'h2'; // the page title when this section opens the page
+const t = texts(lang);
+---
+<section class="hero">
+  <Img src={s.image} alt={tr(s.alt, lang)} widths={[700, 1100, 1920]} eager class="hero-img" />
+  <div class="wrap hero-in">
+    <H>{x.title || title}</H>
+    {x.lead && <p>{x.lead}</p>}
+    <div class="row">
+      <a class="btn caramel" href={quoteUrl(lang)}>{t.buttons.quote}</a>
+      <a class="btn ghost" href={url(lang, 'page', 'products')}>{t.buttons.allProducts}</a>
+    </div>
+  </div>
+</section>

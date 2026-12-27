@@ -1,0 +1,13 @@
+---
+import { settings, texts, tr, list } from '../lib/content.js';
+const { s, x, lang } = Astro.props;
+const t = texts(lang);
+---
+<div class="wrap sheet legal">
+  <h2>{x.title}</h2>
+  <dl>
+    {list(s.rows).map((r) => <div><dt>{tr(r.label, lang)}</dt><dd class:list={{ todo: !r.value }}>{r.value || t.legal.pending}</dd></div>)}
+    {settings.address && <div><dt>{t.form.address}</dt><dd>{settings.address}</dd></div>}
+    {settings.phone && <div><dt>{t.form.phoneLabel}</dt><dd>{settings.phone}</dd></div>}
+  </dl>
+</div>

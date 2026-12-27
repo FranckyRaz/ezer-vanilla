@@ -1,0 +1,251 @@
+{
+  "fr": {
+    "buttons": {
+      "quote": "Demander un devis",
+      "see": "Voir la fiche",
+      "allProducts": "Voir tous les produits",
+      "menu": "Menu",
+      "close": "Fermer",
+      "skip": "Aller au contenu",
+      "language": "Langue"
+    },
+    "cta": {
+      "title": "Parlons de votre projet",
+      "body": "Dites-nous le produit, la quantité et le pays de livraison. Nous vous envoyons le prix et le délai. Un échantillon est possible."
+    },
+    "footer": {
+      "tagline": "Vanilles et épices de Madagascar, sélectionnées et préparées dans la région SAVA.",
+      "contact": "Contact",
+      "explore": "Explorer"
+    },
+    "product": {
+      "sheet": "Fiche technique",
+      "audience": "Pour qui",
+      "others": "Autres produits",
+      "photo": "Voir la photo",
+      "method": "Découvrir notre savoir-faire",
+      "onRequest": "Sur demande",
+      "months": "{n} mois",
+      "product": "Produit",
+      "grade": "Qualité",
+      "best": "Idéal pour"
+    },
+    "specs": {
+      "composition": "Composition",
+      "grain": "Granulométrie",
+      "dosage": "Dosage",
+      "moisture": "Humidité",
+      "length": "Longueur",
+      "vanillin": "Vanilline",
+      "origin": "Origine",
+      "method": "Préparation",
+      "criteria": "Critères",
+      "shelf": "Conservation",
+      "packaging": "Emballage",
+      "seeds": "Grains"
+    },
+    "form": {
+      "product": "Produit",
+      "choose": "Choisir un produit",
+      "spices": "Épices",
+      "unsure": "Je ne sais pas encore",
+      "qty": "Quantité",
+      "qtyHint": "Par exemple : 20 kg",
+      "size": "Taille des gousses",
+      "optional": "facultatif",
+      "country": "Pays de livraison",
+      "name": "Nom",
+      "company": "Entreprise",
+      "email": "E-mail",
+      "phone": "Téléphone ou WhatsApp",
+      "message": "Message",
+      "sample": "Je souhaite recevoir un échantillon",
+      "send": "Envoyer la demande",
+      "sending": "Envoi en cours…",
+      "ok": "Votre demande est envoyée. Nous vous répondrons dès que possible.",
+      "fail": "L’envoi a échoué. Réessayez, ou appelez-nous.",
+      "off": "Le formulaire n’est pas encore activé : rien n’a été envoyé. Appelez-nous pour votre demande.",
+      "direct": "Nous contacter directement",
+      "phoneLabel": "Téléphone",
+      "hours": "Horaires",
+      "hoursNote": "heure de Madagascar",
+      "address": "Adresse",
+      "privacy": "Vos informations servent uniquement à répondre à votre demande.",
+      "privacyLink": "Données personnelles"
+    },
+    "legal": {
+      "pending": "À compléter avant la mise en ligne"
+    },
+    "notFound": {
+      "title": "Page introuvable",
+      "body": "Cette page n’existe pas ou a été déplacée.",
+      "back": "Retour à l’accueil"
+    }
+  },
+  "en": {
+    "buttons": {
+      "quote": "Request a quote",
+      "see": "View details",
+      "allProducts": "See all products",
+      "menu": "Menu",
+      "close": "Close",
+      "skip": "Skip to content",
+      "language": "Language"
+    },
+    "cta": {
+      "title": "Let’s talk about your project",
+      "body": "Tell us the product, quantity and delivery country. We will send you a price and lead time. Samples are available."
+    },
+    "footer": {
+      "tagline": "Vanilla and spices from Madagascar, selected and prepared in the SAVA region.",
+      "contact": "Contact",
+      "explore": "Explore"
+    },
+    "product": {
+      "sheet": "Technical data",
+      "audience": "Who it is for",
+      "others": "Other products",
+      "photo": "View photo",
+      "method": "Discover our know-how",
+      "onRequest": "On request",
+      "months": "{n} months",
+      "product": "Product",
+      "grade": "Quality",
+      "best": "Best for"
+    },
+    "specs": {
+      "composition": "Composition",
+      "grain": "Particle size",
+      "dosage": "Dosage",
+      "moisture": "Moisture",
+      "length": "Length",
+      "vanillin": "Vanillin",
+      "origin": "Origin",
+      "method": "Preparation",
+      "criteria": "Criteria",
+      "shelf": "Shelf life",
+      "packaging": "Packaging",
+      "seeds": "Seeds"
+    },
+    "form": {
+      "product": "Product",
+      "choose": "Choose a product",
+      "spices": "Spices",
+      "unsure": "Not sure yet",
+      "qty": "Quantity",
+      "qtyHint": "For example: 20 kg",
+      "size": "Pod size",
+      "optional": "optional",
+      "country": "Delivery country",
+      "name": "Name",
+      "company": "Company",
+      "email": "Email",
+      "phone": "Phone or WhatsApp",
+      "message": "Message",
+      "sample": "I would like to receive a sample",
+      "send": "Send request",
+      "sending": "Sending…",
+      "ok": "Your request has been sent. We will reply as soon as possible.",
+      "fail": "Sending failed. Please try again, or call us.",
+      "off": "The form is not active yet, so nothing was sent. Please call us with your request.",
+      "direct": "Contact us directly",
+      "phoneLabel": "Phone",
+      "hours": "Hours",
+      "hoursNote": "Madagascar time",
+      "address": "Address",
+      "privacy": "We only use your details to answer your request.",
+      "privacyLink": "Personal data"
+    },
+    "legal": {
+      "pending": "To be completed before launch"
+    },
+    "notFound": {
+      "title": "Page not found",
+      "body": "This page does not exist or has moved.",
+      "back": "Back to home"
+    }
+  },
+  "zh": {
+    "buttons": {
+      "quote": "索取报价",
+      "see": "查看详情",
+      "allProducts": "查看全部产品",
+      "menu": "菜单",
+      "close": "关闭",
+      "skip": "跳至内容",
+      "language": "语言"
+    },
+    "cta": {
+      "title": "聊聊您的项目",
+      "body": "请告诉我们产品、数量和收货国家，我们会回复价格和交货时间，并可提供样品。"
+    },
+    "footer": {
+      "tagline": "马达加斯加香草与香料，在 SAVA 地区甄选和加工。",
+      "contact": "联系方式",
+      "explore": "浏览"
+    },
+    "product": {
+      "sheet": "技术参数",
+      "audience": "适用客户",
+      "others": "其他产品",
+      "photo": "查看照片",
+      "method": "了解我们的工艺",
+      "onRequest": "请咨询",
+      "months": "{n} 个月",
+      "product": "产品",
+      "grade": "等级",
+      "best": "适用于"
+    },
+    "specs": {
+      "composition": "成分",
+      "grain": "粒度",
+      "dosage": "用量",
+      "moisture": "含水量",
+      "length": "长度",
+      "vanillin": "香兰素",
+      "origin": "产地",
+      "method": "加工方式",
+      "criteria": "标准",
+      "shelf": "保质期",
+      "packaging": "包装",
+      "seeds": "籽粒"
+    },
+    "form": {
+      "product": "产品",
+      "choose": "选择产品",
+      "spices": "香料",
+      "unsure": "尚未确定",
+      "qty": "数量",
+      "qtyHint": "例如：20 公斤",
+      "size": "香草荚长度",
+      "optional": "选填",
+      "country": "收货国家",
+      "name": "姓名",
+      "company": "公司",
+      "email": "电子邮箱",
+      "phone": "电话或 WhatsApp",
+      "message": "留言",
+      "sample": "我希望收到样品",
+      "send": "发送请求",
+      "sending": "正在发送…",
+      "ok": "您的请求已发送，我们会尽快回复。",
+      "fail": "发送失败，请重试或致电我们。",
+      "off": "表单尚未启用，内容未发送。请致电联系我们。",
+      "direct": "直接联系我们",
+      "phoneLabel": "电话",
+      "hours": "工作时间",
+      "hoursNote": "马达加斯加时间",
+      "address": "地址",
+      "privacy": "您的信息仅用于回复您的请求。",
+      "privacyLink": "个人信息"
+    },
+    "legal": {
+      "pending": "上线前补充"
+    },
+    "notFound": {
+      "title": "页面不存在",
+      "body": "该页面不存在或已移动。",
+      "back": "返回首页"
+    }
+  }
+}

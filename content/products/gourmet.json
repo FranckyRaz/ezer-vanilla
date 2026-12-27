@@ -1,0 +1,135 @@
+{
+  "visible": true,
+  "position": 10,
+  "family": "pods",
+  "address": {
+    "fr": "vanille-noir-gourmet",
+    "en": "vanilla-black-gourmet",
+    "zh": "vanilla-black-gourmet"
+  },
+  "images": [
+    "/src/assets/img/gourmet.jpg",
+    "/src/assets/img/gourmet-2.jpg",
+    "/src/assets/img/gourmet-3.jpg"
+  ],
+  "figures": {
+    "moisture": "30–35 %",
+    "length": "14–20 cm",
+    "vanillin": "1,6–2,4 %",
+    "shelf": "24"
+  },
+  "facts": [
+    "moisture",
+    "length",
+    "vanillin"
+  ],
+  "text": {
+    "fr": {
+      "name": "Vanille Noire Gourmet",
+      "grade": "Grade A",
+      "kind": "Gousse noire, souple, non fendue",
+      "short": "Gousses charnues et souples, au profil riche et intense, pour la pâtisserie et la gastronomie.",
+      "intro": "Une gousse grasse, luisante et intensément parfumée. Son humidité élevée facilite le grainage et préserve toute sa souplesse.",
+      "origin": "SAVA, Madagascar : Sambava, Antalaha, Vohémar, Andapa",
+      "packaging": "Sous vide alimentaire hermétique",
+      "method": "Échaudage traditionnel, étuvage, séchage mixte (soleil et ombre), affinage en caisses en bois",
+      "criteria": "Non fendue, noire à brun foncé, très souple, sans tavelure majeure",
+      "shelfText": "24 mois, dans un endroit frais, sec et à l’abri de la lumière",
+      "whyTitle": "Charnue, d’un noir profond, assez souple pour se plier sans se briser.",
+      "why": "La Noire Gourmet est la plus haute qualité de notre gamme. Son affinage lent en caisses de bois demande de la patience et un suivi précis, gousse après gousse.\n\nIl en résulte une vanille riche en huiles aromatiques et en grains luisants, choisie par les chefs et pâtissiers qui veulent à la fois la puissance et le visuel.",
+      "usesTitle": "Pour les créations où le grain se voit.",
+      "audience": [
+        "Pâtisseries haut de gamme",
+        "Restaurants gastronomiques",
+        "Maîtres chocolatiers",
+        "Glaciers artisanaux",
+        "Épiceries fines"
+      ]
+    },
+    "en": {
+      "name": "Black Gourmet Vanilla",
+      "grade": "Grade A",
+      "kind": "Black, supple, unsplit pod",
+      "short": "Plump, supple pods with a rich, intense profile, for pastry and fine cooking.",
+      "intro": "An oily, glossy and intensely fragrant pod. Its high moisture keeps it supple and makes the seeds easy to scrape.",
+      "origin": "SAVA, Madagascar: Sambava, Antalaha, Vohémar, Andapa",
+      "packaging": "Airtight, food-grade vacuum pack",
+      "method": "Traditional scalding, sweating, sun and shade drying, conditioning in wooden boxes",
+      "criteria": "Unsplit, black to dark brown, very supple, no major blemishes",
+      "shelfText": "24 months in a cool, dry place away from light",
+      "whyTitle": "Plump, deep black, and supple enough to bend without breaking.",
+      "why": "Black Gourmet is the highest quality in our range. Slow conditioning in wooden boxes takes patience and close attention, pod by pod.\n\nThe result is a vanilla rich in aromatic oils and glossy seeds, chosen by chefs and pastry chefs who want both flavour and visual impact.",
+      "usesTitle": "For creations where the seeds show.",
+      "audience": [
+        "Fine pastry shops",
+        "Fine-dining restaurants",
+        "Master chocolatiers",
+        "Artisan ice-cream makers",
+        "Delicatessens"
+      ]
+    },
+    "zh": {
+      "name": "美食级黑香草荚",
+      "grade": "A 级",
+      "kind": "黑色、柔软、未开裂",
+      "short": "荚肉饱满柔软，香气浓郁，适合高端烘焙与餐饮。",
+      "intro": "荚体油润有光泽，香气浓郁。较高的含水量使其保持柔软，也便于刮取香草籽。",
+      "origin": "马达加斯加 SAVA 地区：桑巴瓦、安塔拉哈、武海马尔、安达帕",
+      "packaging": "食品级密封真空包装",
+      "method": "传统热水杀青、发汗、日晒与阴干交替、木箱陈化",
+      "criteria": "未开裂，黑色至深褐色，非常柔软，无明显斑痕",
+      "shelfText": "24 个月，存放于阴凉干燥避光处",
+      "whyTitle": "饱满、乌黑，柔软到可弯折而不断裂。",
+      "why": "这是我们产品系列中的最高等级。在木箱中缓慢陈化，需要耐心，也需要逐荚细致检查。\n\n成品富含芳香油脂和油亮的香草籽，深受追求风味与视觉效果的主厨和甜点师青睐。",
+      "usesTitle": "适合需要看得见香草籽的作品。",
+      "audience": [
+        "高端甜品店",
+        "精致餐厅",
+        "巧克力大师",
+        "手工冰淇淋店",
+        "精品食品店"
+      ]
+    }
+  },
+  "uses": [
+    {
+      "image": "/src/assets/img/use-entremets.jpg",
+      "title": {
+        "fr": "Entremets et crémeux",
+        "en": "Entremets and creams",
+        "zh": "慕斯蛋糕与奶油"
+      },
+      "description": {
+        "fr": "Le grain gratté reste visible dans les crèmes, crêpes et entremets.",
+        "en": "Scraped seeds stay visible in creams, crêpes and layered desserts.",
+        "zh": "刮下的香草籽在奶油、可丽饼和甜点中清晰可见。"
+      }
+    },
+    {
+      "image": "/src/assets/img/use-glace.jpg",
+      "title": {
+        "fr": "Glaces",
+        "en": "Ice cream",
+        "zh": "冰淇淋"
+      },
+      "description": {
+        "fr": "Un arôme puissant qui résiste au froid.",
+        "en": "A powerful aroma that holds up in the cold.",
+        "zh": "香气浓郁，低温下依然突出。"
+      }
+    },
+    {
+      "image": "/src/assets/img/use-infusion.jpg",
+      "title": {
+        "fr": "Sauces et infusions à froid",
+        "en": "Sauces and cold infusions",
+        "zh": "酱汁与冷泡"
+      },
+      "description": {
+        "fr": "Gousse fendue et grattée à la main pour une diffusion lente.",
+        "en": "Split and scraped by hand for a slow release.",
+        "zh": "手工剖开刮籽，香气缓慢释放。"
+      }
+    }
+  ]
+}

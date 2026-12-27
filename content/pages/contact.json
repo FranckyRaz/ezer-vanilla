@@ -1,0 +1,35 @@
+{
+  "visible": true,
+  "menu": false,
+  "position": 50,
+  "address": {
+    "fr": "contact",
+    "en": "contact",
+    "zh": "contact"
+  },
+  "text": {
+    "fr": {
+      "menu": "",
+      "title": "Demander un devis",
+      "lead": "Quelques précisions suffisent. Nous vous répondons avec un prix et un délai.",
+      "description": "Demandez un devis ou un échantillon de vanille de Madagascar. Indiquez le produit, la quantité et le pays de livraison."
+    },
+    "en": {
+      "menu": "",
+      "title": "Request a quote",
+      "lead": "A few details are enough. We will reply with a price and lead time.",
+      "description": "Request a quote or sample of Madagascar vanilla. Tell us the product, quantity and delivery country."
+    },
+    "zh": {
+      "menu": "",
+      "title": "索取报价",
+      "lead": "只需提供几项信息，我们会回复价格和交货时间。",
+      "description": "索取马达加斯加香草报价或样品。请注明产品、数量和收货国家。"
+    }
+  },
+  "sections": [
+    {
+      "_block": "quoteForm"
+    }
+  ]
+}

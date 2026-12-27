@@ -1,0 +1,66 @@
+---
+import { settings, products, productText, texts, url } from '../lib/content.js';
+const { lang } = Astro.props;
+const t = texts(lang);
+const f = t.form;
+const endpoint = /^https:\/\//.test(settings.formEndpoint ?? '') ? settings.formEndpoint : '';
+const whatsapp = (settings.whatsapp ?? '').replace(/\D/g, '');
+---
+<div class="wrap quote">
+  <form id="quote" method="post" action={endpoint || undefined} data-endpoint={endpoint} data-ok={f.ok} data-fail={f.fail} data-off={f.off} data-sending={f.sending}>
+    <input type="hidden" name="language" value={lang} />
+    <p class="trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off" /></label></p>
+    <div class="field full"><label for="product">{f.product}</label>
+      <select id="product" name="product" required>
+        <option value="">{f.choose}</option>
+        {products.map((p) => <option value={p.id}>{productText(p, lang).name}</option>)}
+        <option value="spices">{f.spices}</option><option value="unsure">{f.unsure}</option>
+      </select></div>
+    <div class="field"><label for="qty">{f.qty}</label><input id="qty" name="quantity" required placeholder={f.qtyHint} /></div>
+    <div class="field"><label for="size">{f.size} <small>({f.optional})</small></label><input id="size" name="size" /></div>
+    <div class="field full"><label for="country">{f.country}</label><input id="country" name="country" required autocomplete="country-name" /></div>
+    <div class="field"><label for="name">{f.name}</label><input id="name" name="name" required autocomplete="name" /></div>
+    <div class="field"><label for="company">{f.company} <small>({f.optional})</small></label><input id="company" name="company" autocomplete="organization" /></div>
+    <div class="field"><label for="email">{f.email}</label><input id="email" name="email" type="email" required autocomplete="email" /></div>
+    <div class="field"><label for="phone">{f.phone} <small>({f.optional})</small></label><input id="phone" name="phone" type="tel" autocomplete="tel" /></div>
+    <div class="field full"><label for="message">{f.message} <small>({f.optional})</small></label><textarea id="message" name="message" rows="5"></textarea></div>
+    <label class="check full"><input type="checkbox" name="sample" value="yes" /> {f.sample}</label>
+    <div class="full"><button class="btn" type="submit">{f.send}</button><p id="status" role="status"></p><p class="small">{f.privacy} <a href={url(lang, 'page', 'legal')}>{f.privacyLink}</a></p></div>
+  </form>
+  <aside>
+    <h2>{f.direct}</h2>
+    <dl>
+      {settings.phone && <div><dt>{f.phoneLabel}</dt><dd><a href={'tel:' + (settings.phone ?? '').replace(/\s/g, '')}>{settings.phone}</a></dd></div>}
+      {whatsapp && <div><dt>WhatsApp</dt><dd><a href={`https://wa.me/${whatsapp}`}>+{whatsapp}</a></dd></div>}
+      {settings.email && <div><dt>{f.email}</dt><dd><a href={`mailto:${settings.email}`}>{settings.email}</a></dd></div>}
+      {settings.hours && <div><dt>{f.hours}</dt><dd>{settings.hours}<br />{f.hoursNote}</dd></div>}
+      {settings.address && <div><dt>{f.address}</dt><dd>{settings.address}</dd></div>}
+    </dl>
+  </aside>
+</div>
+<script>
+  const form = document.querySelector<HTMLFormElement>('#quote')!;
+  const status = document.querySelector<HTMLElement>('#status')!;
+  const button = form.querySelector('button')!;
+  const select = form.querySelector('select')!;
+  const wanted = new URLSearchParams(location.search).get('product');
+  if (wanted && [...select.options].some((o) => o.value === wanted)) select.value = wanted;
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const d = form.dataset;
+    const show = (text = '', kind = '') => { status.textContent = text; status.className = kind; };
+    if (!d.endpoint) return show(d.off, 'bad');
+    button.disabled = true;
+    show(d.sending);
+    try {
+      const r = await fetch(d.endpoint, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
+      if (!r.ok) throw new Error(String(r.status));
+      form.reset();
+      show(d.ok, 'good');
+    } catch {
+      show(d.fail, 'bad');
+    }
+    button.disabled = false;
+  });
+</script>

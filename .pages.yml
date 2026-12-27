@@ -1,0 +1,486 @@
+# Admin area (https://app.pagescms.org). Labels are in French, for the person who edits the site.
+media:
+  - name: photos
+    label: Photos
+    input: src/assets/img
+    output: /src/assets/img
+    extensions: [jpg, jpeg, png, webp]
+    rename: safe
+    maxsize: 8MB
+
+i18n:
+  default: fr
+  locales:
+    - { code: fr, label: Français }
+    - { code: en, label: English }
+    - { code: zh, label: 中文 }
+
+components:
+  photo:
+    label: Photo
+    type: image
+  alt:
+    label: Description de la photo
+    description: Une phrase courte, lue aux personnes malvoyantes et par Google.
+    type: string
+    localized: true
+  photos:
+    label: Photos
+    type: object
+    list: { collapsible: { summary: "Photo {index}" } }
+    fields:
+      - { name: image, component: photo }
+      - { name: alt, component: alt }
+  page-link:
+    label: Page à ouvrir avec le lien
+    type: reference
+    options: { collection: pages, value: "{basename}", label: "{primary}" }
+
+content:
+  - name: products
+    label: Produits
+    icon: Package
+    type: collection
+    path: content/products
+    filename: "{primary}.json"
+    format: json
+    create: { label: Ajouter un produit }
+    i18n: { scheme: fields }
+    view:
+      fields: [text.name, family, position, visible]
+      primary: text.name
+      sort: [position]
+      default: { sort: position, order: asc }
+    operations: { rename: false }
+    fields:
+      - { name: visible, label: Visible sur le site, type: boolean, default: true }
+      - { name: position, label: Ordre d'affichage, description: "Les plus petits nombres apparaissent en premier (10, 20, 30…).", type: number }
+      - name: family
+        label: Catégorie
+        type: reference
+        options: { collection: families, value: "{basename}", label: "{primary}" }
+      - name: address
+        label: Adresse de la page
+        description: "Facultatif : créée toute seule si vide. Exemple : **vanille-bio**. Évitez de la changer après la mise en ligne."
+        type: string
+        localized: true
+        pattern: { regex: "^[a-z0-9]+(-[a-z0-9]+)*$", message: "Lettres minuscules sans accent, chiffres et tirets uniquement" }
+      - name: images
+        label: Photos du produit
+        description: La première est la photo principale.
+        type: image
+        options: { multiple: { max: 8 } }
+      - name: figures
+        label: Caractéristiques (communes aux trois langues)
+        type: object
+        fields:
+          - { name: moisture, label: Humidité, description: "Exemple : 30–35 %", type: string }
+          - { name: length, label: Longueur, description: "Exemple : 14–20 cm", type: string }
+          - { name: vanillin, label: Vanilline, description: "Exemple : 1,6–2,4 %", type: string }
+          - { name: grain, label: Granulométrie, description: "Exemple : 300–500 µm", type: string }
+          - { name: shelf, label: Conservation en mois, description: "Le nombre seul, par exemple 24 ou 18–24", type: string }
+      - name: facts
+        label: Chiffres mis en avant en haut de la fiche
+        description: "Trois au maximum. Une valeur vide s'affiche « Sur demande »."
+        type: select
+        options:
+          multiple: true
+          max: 3
+          values:
+            - { value: moisture, label: Humidité }
+            - { value: length, label: Longueur }
+            - { value: vanillin, label: Vanilline }
+            - { value: grain, label: Granulométrie }
+            - { value: shelf, label: Conservation }
+            - { value: dosage, label: Dosage }
+            - { value: seeds, label: Grains }
+      - name: text
+        label: Textes
+        type: object
+        localized: true
+        fields:
+          - { name: name, label: Nom, description: "Le français suffit pour commencer : une langue vide reprend l'anglais, puis le français.", type: string }
+          - { name: grade, label: Qualité, description: "Exemple : Grade A", type: string }
+          - { name: kind, label: Type, description: "Exemple : Gousse noire, souple", type: string }
+          - { name: short, label: Résumé pour les listes, type: text }
+          - { name: intro, label: Introduction de la fiche, type: text }
+          - { name: origin, label: Origine, type: string }
+          - { name: method, label: Préparation, type: text }
+          - { name: criteria, label: Critères, type: text }
+          - { name: composition, label: Composition, type: text }
+          - { name: packaging, label: Emballage, type: string }
+          - { name: dosage, label: Dosage court, type: string }
+          - { name: dosageText, label: Dosage détaillé, type: string }
+          - { name: seeds, label: Grains, type: string }
+          - { name: lengthText, label: "Longueur : texte détaillé (facultatif)", type: string }
+          - { name: vanillinText, label: "Vanilline : texte détaillé (facultatif)", type: string }
+          - { name: shelfText, label: "Conservation : texte détaillé (facultatif)", type: string }
+          - name: extra
+            label: Autres lignes de la fiche technique
+            type: object
+            list: { collapsible: { summary: "{label}" } }
+            fields:
+              - { name: label, label: Intitulé, type: string }
+              - { name: value, label: Valeur, type: string }
+          - { name: whyTitle, label: "Présentation : titre", type: string }
+          - { name: why, label: "Présentation : texte", description: Laissez une ligne vide entre deux paragraphes., type: text }
+          - { name: usesTitle, label: "Utilisations : titre", type: string }
+          - { name: audience, label: Pour qui, type: string, list: true }
+      - name: uses
+        label: Utilisations recommandées
+        type: object
+        list: { max: 6, collapsible: { collapsed: true, summary: "Utilisation {index}" } }
+        fields:
+          - { name: image, component: photo }
+          - { name: title, label: Titre, type: string, localized: true }
+          - { name: description, label: Description, type: text, localized: true }
+
+  - name: families
+    label: Catégories
+    icon: Folder01
+    type: collection
+    path: content/families
+    filename: "{primary}.json"
+    format: json
+    create: { label: Ajouter une catégorie }
+    i18n: { scheme: fields }
+    view:
+      fields: [name, position]
+      primary: name
+      default: { sort: position, order: asc }
+    operations: { rename: false }
+    fields:
+      - { name: name, label: Nom, type: string, localized: true }
+      - { name: position, label: Ordre d'affichage, type: number }
+
+  - name: pages
+    label: Pages
+    icon: File01
+    type: collection
+    path: content/pages
+    filename: "{primary}.json"
+    format: json
+    create: { label: Ajouter une page }
+    i18n: { scheme: fields }
+    view:
+      fields: [text.title, menu, position, visible]
+      primary: text.title
+      default: { sort: position, order: asc }
+    # Renaming would break the links between pages.
+    operations: { rename: false }
+    fields:
+      - { name: visible, label: Visible sur le site, description: "Gardez toujours l'accueil, les produits et le devis visibles.", type: boolean, default: true }
+      - { name: menu, label: Afficher dans le menu, type: boolean, default: false }
+      - { name: position, label: Ordre dans le menu, type: number }
+      - name: address
+        label: Adresse de la page
+        description: "Vide pour l'accueil. Évitez de la changer après la mise en ligne."
+        type: string
+        localized: true
+        pattern: { regex: "^([a-z0-9]+(-[a-z0-9]+)*)?$", message: "Lettres minuscules sans accent, chiffres et tirets uniquement" }
+      - name: text
+        label: Titre et référencement
+        type: object
+        localized: true
+        fields:
+          - { name: title, label: Titre, type: string }
+          - { name: menu, label: Nom dans le menu, description: "Si vide, le titre est utilisé.", type: string }
+          - { name: lead, label: Introduction sous le titre, type: text }
+          - { name: description, label: Description pour Google, type: text, options: { maxlength: 200 } }
+      - name: sections
+        label: Sections de la page
+        description: "Ajoutez, supprimez ou déplacez les sections. L'ordre ici est l'ordre sur la page."
+        type: block
+        list: { collapsible: { collapsed: true } }
+        blocks:
+          - name: hero
+            label: Grande photo d'ouverture
+            fields:
+              - { name: image, component: photo }
+              - { name: alt, component: alt }
+              - name: text
+                label: Textes
+                type: object
+                localized: true
+                fields:
+                  - { name: title, label: Titre, type: string }
+                  - { name: lead, label: Texte, type: text }
+          - name: text
+            label: Texte, avec ou sans photo
+            fields:
+              - { name: images, component: photos, label: Photos (deux au maximum) }
+              - name: imageSide
+                label: Côté des photos
+                type: select
+                options: { values: [{ value: left, label: À gauche }, { value: right, label: À droite }] }
+              - name: background
+                label: Fond
+                type: select
+                options: { values: [{ value: white, label: Blanc }, { value: cream, label: Crème }] }
+              - { name: link, component: page-link }
+              - name: text
+                label: Textes
+                type: object
+                localized: true
+                fields:
+                  - { name: title, label: Titre, type: string }
+                  - { name: body, label: Texte, description: Laissez une ligne vide entre deux paragraphes., type: text }
+                  - name: parts
+                    label: Sous-parties
+                    type: object
+                    list: { collapsible: { summary: "{title}" } }
+                    fields:
+                      - { name: title, label: Sous-titre, type: string }
+                      - { name: body, label: Texte, type: text }
+                      - { name: bullets, label: Liste, type: string, list: true }
+                  - { name: linkLabel, label: Texte du lien, type: string }
+          - name: products
+            label: Tous les produits
+            fields:
+              - { name: large, label: Nombre de produits affichés en grand, type: number, options: { min: 0, max: 4 } }
+              - name: text
+                label: Textes
+                type: object
+                localized: true
+                fields:
+                  - { name: title, label: Titre, type: string }
+                  - { name: lead, label: Texte, type: text }
+                  - { name: note, label: Note sous les produits, type: text }
+          - name: catalogue
+            label: Produits classés par catégorie
+            fields:
+              - { name: note, label: Note interne (non affichée), type: string }
+          - name: comparison
+            label: Tableau comparatif
+            fields:
+              - name: text
+                label: Textes
+                type: object
+                localized: true
+                fields:
+                  - { name: title, label: Titre, type: string }
+          - name: steps
+            label: Étapes numérotées
+            fields:
+              - { name: image, component: photo, label: Photo (facultative) }
+              - { name: alt, component: alt }
+              - { name: link, component: page-link }
+              - name: text
+                label: Textes
+                type: object
+                localized: true
+                fields:
+                  - { name: title, label: Titre, type: string }
+                  - name: items
+                    label: Étapes
+                    type: object
+                    list: { collapsible: { summary: "{index}. {title}" } }
+                    fields:
+                      - { name: title, label: Titre, type: string }
+                      - { name: description, label: Texte, type: text }
+                  - { name: linkLabel, label: Texte du lien, type: string }
+          - name: points
+            label: Points forts sur fond vert
+            fields:
+              - name: text
+                label: Textes
+                type: object
+                localized: true
+                fields:
+                  - { name: title, label: Titre, type: string }
+                  - name: items
+                    label: Points
+                    type: object
+                    list: { collapsible: { summary: "{title}" } }
+                    fields:
+                      - { name: title, label: Titre, type: string }
+                      - { name: description, label: Texte, type: text }
+          - name: promise
+            label: Engagement sur fond vert
+            fields:
+              - name: text
+                label: Textes
+                type: object
+                localized: true
+                fields:
+                  - { name: title, label: Titre, type: string }
+                  - { name: statement, label: Phrase principale, type: text }
+                  - { name: bullets, label: Liste, type: string, list: true }
+          - name: photo
+            label: Photo large
+            fields:
+              - { name: image, component: photo }
+              - { name: alt, component: alt }
+          - name: gallery
+            label: Galerie de photos
+            fields:
+              - { name: images, component: photos }
+              - name: text
+                label: Textes
+                type: object
+                localized: true
+                fields:
+                  - { name: title, label: Titre, type: string }
+          - name: quoteForm
+            label: Formulaire de devis et coordonnées
+            fields:
+              - { name: note, label: Note interne (non affichée), type: string }
+          - name: legalDetails
+            label: Informations légales
+            fields:
+              - name: text
+                label: Textes
+                type: object
+                localized: true
+                fields:
+                  - { name: title, label: Titre, type: string }
+              - name: rows
+                label: Lignes
+                type: object
+                list: { collapsible: { summary: "{value}" } }
+                fields:
+                  - { name: label, label: Intitulé, type: string, localized: true }
+                  - { name: value, label: Valeur, type: string }
+          - name: cta
+            label: Bandeau « Demander un devis »
+            fields:
+              - { name: note, label: Note interne (non affichée), type: string }
+
+  - name: settings
+    label: Coordonnées et réglages
+    icon: Settings01
+    type: file
+    path: content/settings.json
+    operations: false
+    fields:
+      - { name: phone, label: Téléphone, type: string }
+      - { name: whatsapp, label: Numéro WhatsApp, description: "Avec l'indicatif, par exemple 261340000000. Vide : le lien n'apparaît pas.", type: string }
+      - { name: email, label: E-mail, description: "Vide : il n'apparaît pas.", type: string }
+      - { name: address, label: Adresse postale, type: string }
+      - { name: hours, label: Horaires, type: string }
+      - { name: slogan, label: Slogan, type: string }
+      - { name: logo, label: Logo, type: image }
+      - name: social
+        label: Réseaux sociaux
+        type: object
+        list: { collapsible: { summary: "{name}" } }
+        fields:
+          - { name: name, label: Nom, type: string }
+          - { name: url, label: Adresse complète (https://…), type: string }
+      - { name: formEndpoint, label: Service qui reçoit les demandes de devis, description: "Réglage technique. Vide : le formulaire n'envoie rien.", type: string }
+      - { name: live, label: Site ouvert à Google, description: À activer uniquement au lancement officiel., type: boolean }
+
+  - name: texts
+    label: Boutons et textes communs
+    icon: Text
+    type: file
+    path: content/texts.json
+    operations: false
+    i18n: { scheme: fields }
+    localized: true
+    fields:
+      - name: buttons
+        label: "Boutons"
+        type: object
+        collapsible: { collapsed: true }
+        fields:
+          - { name: quote, label: "Demander un devis", type: string }
+          - { name: see, label: "Voir la fiche", type: string }
+          - { name: allProducts, label: "Voir tous les produits", type: string }
+          - { name: menu, label: "Menu", type: string }
+          - { name: close, label: "Fermer", type: string }
+          - { name: skip, label: "Aller au contenu", type: string }
+          - { name: language, label: "Langue", type: string }
+      - name: cta
+        label: "Bandeau « Demander un devis »"
+        type: object
+        collapsible: { collapsed: true }
+        fields:
+          - { name: title, label: "Parlons de votre projet", type: string }
+          - { name: body, label: "Dites-nous le produit, la quantité et le pays de livraiso…", type: text }
+      - name: footer
+        label: "Pied de page"
+        type: object
+        collapsible: { collapsed: true }
+        fields:
+          - { name: tagline, label: "Vanilles et épices de Madagascar, sélectionnées et prépar…", type: text }
+          - { name: contact, label: "Contact", type: string }
+          - { name: explore, label: "Explorer", type: string }
+      - name: product
+        label: "Fiches produits"
+        type: object
+        collapsible: { collapsed: true }
+        fields:
+          - { name: sheet, label: "Fiche technique", type: string }
+          - { name: audience, label: "Pour qui", type: string }
+          - { name: others, label: "Autres produits", type: string }
+          - { name: photo, label: "Voir la photo", type: string }
+          - { name: method, label: "Découvrir notre savoir-faire", type: string }
+          - { name: onRequest, label: "Sur demande", type: string }
+          - { name: months, label: "{n} mois", description: "Gardez {n}, remplacé par le nombre.", type: string }
+          - { name: product, label: "Produit", type: string }
+          - { name: grade, label: "Qualité", type: string }
+          - { name: best, label: "Idéal pour", type: string }
+      - name: specs
+        label: "Intitulés de la fiche technique"
+        type: object
+        collapsible: { collapsed: true }
+        fields:
+          - { name: composition, label: "Composition", type: string }
+          - { name: grain, label: "Granulométrie", type: string }
+          - { name: dosage, label: "Dosage", type: string }
+          - { name: moisture, label: "Humidité", type: string }
+          - { name: length, label: "Longueur", type: string }
+          - { name: vanillin, label: "Vanilline", type: string }
+          - { name: origin, label: "Origine", type: string }
+          - { name: method, label: "Préparation", type: string }
+          - { name: criteria, label: "Critères", type: string }
+          - { name: shelf, label: "Conservation", type: string }
+          - { name: packaging, label: "Emballage", type: string }
+          - { name: seeds, label: "Grains", type: string }
+      - name: form
+        label: "Formulaire de devis"
+        type: object
+        collapsible: { collapsed: true }
+        fields:
+          - { name: product, label: "Produit", type: string }
+          - { name: choose, label: "Choisir un produit", type: string }
+          - { name: spices, label: "Épices", type: string }
+          - { name: unsure, label: "Je ne sais pas encore", type: string }
+          - { name: qty, label: "Quantité", type: string }
+          - { name: qtyHint, label: "Par exemple : 20 kg", type: string }
+          - { name: size, label: "Taille des gousses", type: string }
+          - { name: optional, label: "facultatif", type: string }
+          - { name: country, label: "Pays de livraison", type: string }
+          - { name: name, label: "Nom", type: string }
+          - { name: company, label: "Entreprise", type: string }
+          - { name: email, label: "E-mail", type: string }
+          - { name: phone, label: "Téléphone ou WhatsApp", type: string }
+          - { name: message, label: "Message", type: string }
+          - { name: sample, label: "Je souhaite recevoir un échantillon", type: string }
+          - { name: send, label: "Envoyer la demande", type: string }
+          - { name: sending, label: "Envoi en cours…", type: string }
+          - { name: ok, label: "Votre demande est envoyée. Nous vous répondrons dès que p…", type: text }
+          - { name: fail, label: "L’envoi a échoué. Réessayez, ou appelez-nous.", type: string }
+          - { name: off, label: "Le formulaire n’est pas encore activé : rien n’a été envo…", type: text }
+          - { name: direct, label: "Nous contacter directement", type: string }
+          - { name: phoneLabel, label: "Téléphone", type: string }
+          - { name: hours, label: "Horaires", type: string }
+          - { name: hoursNote, label: "heure de Madagascar", type: string }
+          - { name: address, label: "Adresse", type: string }
+          - { name: privacy, label: "Vos informations servent uniquement à répondre à votre de…", type: text }
+          - { name: privacyLink, label: "Données personnelles", type: string }
+      - name: legal
+        label: "Mentions légales"
+        type: object
+        collapsible: { collapsed: true }
+        fields:
+          - { name: pending, label: "À compléter avant la mise en ligne", type: string }
+      - name: notFound
+        label: "Page introuvable"
+        type: object
+        collapsible: { collapsed: true }
+        fields:
+          - { name: title, label: "Page introuvable", type: string }
+          - { name: body, label: "Cette page n’existe pas ou a été déplacée.", type: string }
+          - { name: back, label: "Retour à l’accueil", type: string }

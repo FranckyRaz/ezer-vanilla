@@ -1,0 +1,25 @@
+{
+  "live": false,
+  "logo": "/src/assets/img/logo.png",
+  "slogan": "From Malagasy Soul to the World",
+  "phone": "+261 34 94 536 52",
+  "whatsapp": "",
+  "email": "",
+  "address": "Lgt n° 05, Cité Soavinandriana, Sambava, Madagascar",
+  "hours": "08:30 – 16:30",
+  "formEndpoint": "",
+  "social": [
+    {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/share/1J8F6yXtN1/"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://instagram.com/ezervanilla"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/company/ezer-vanilla/"
+    }
+  ]
+}

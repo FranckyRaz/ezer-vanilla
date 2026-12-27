@@ -1,0 +1,119 @@
+{
+  "visible": true,
+  "menu": false,
+  "position": 60,
+  "address": {
+    "fr": "mentions-legales",
+    "en": "legal",
+    "zh": "legal"
+  },
+  "text": {
+    "fr": {
+      "menu": "",
+      "title": "Mentions légales et confidentialité",
+      "description": "Mentions légales et politique de confidentialité du site Ezer Vanilla."
+    },
+    "en": {
+      "menu": "",
+      "title": "Legal notice and privacy",
+      "description": "Legal notice and privacy policy for the Ezer Vanilla website."
+    },
+    "zh": {
+      "menu": "",
+      "title": "法律声明与隐私",
+      "description": "Ezer Vanilla 网站的法律声明与隐私政策。"
+    }
+  },
+  "sections": [
+    {
+      "_block": "legalDetails",
+      "rows": [
+        {
+          "label": {
+            "fr": "Raison sociale",
+            "en": "Company name",
+            "zh": "公司名称"
+          },
+          "value": ""
+        },
+        {
+          "label": {
+            "fr": "Forme juridique",
+            "en": "Legal form",
+            "zh": "法律形式"
+          },
+          "value": ""
+        },
+        {
+          "label": {
+            "fr": "NIF",
+            "en": "Tax number (NIF)",
+            "zh": "税号 (NIF)"
+          },
+          "value": ""
+        },
+        {
+          "label": {
+            "fr": "STAT",
+            "en": "Statistics number (STAT)",
+            "zh": "统计编号 (STAT)"
+          },
+          "value": ""
+        },
+        {
+          "label": {
+            "fr": "RCS",
+            "en": "Trade register (RCS)",
+            "zh": "商业登记号 (RCS)"
+          },
+          "value": ""
+        },
+        {
+          "label": {
+            "fr": "Responsable de la publication",
+            "en": "Publication manager",
+            "zh": "发布负责人"
+          },
+          "value": ""
+        },
+        {
+          "label": {
+            "fr": "Hébergeur",
+            "en": "Hosting provider",
+            "zh": "托管服务商"
+          },
+          "value": ""
+        }
+      ],
+      "text": {
+        "fr": {
+          "title": "Éditeur du site"
+        },
+        "en": {
+          "title": "Site publisher"
+        },
+        "zh": {
+          "title": "网站发布者"
+        }
+      }
+    },
+    {
+      "_block": "text",
+      "background": "white",
+      "text": {
+        "fr": {
+          "title": "Données personnelles",
+          "body": "Le formulaire de devis recueille les informations que vous saisissez : nom, entreprise, coordonnées et détails de la demande. Elles servent uniquement à vous répondre.\n\nCe site n’utilise pas de cookies publicitaires ni d’outil de mesure d’audience.\n\nVous pouvez demander l’accès, la correction ou la suppression de vos données en nous contactant."
+        },
+        "en": {
+          "title": "Personal data",
+          "body": "The quote form collects the information you enter: name, company, contact details and request. We only use it to reply to you.\n\nThis site uses no advertising cookies and no audience measurement tool.\n\nYou can ask to access, correct or delete your data by contacting us."
+        },
+        "zh": {
+          "title": "个人信息",
+          "body": "报价表单收集您填写的信息，包括姓名、公司、联系方式和需求内容，仅用于回复您。\n\n本网站不使用广告 Cookie，也不使用访问统计工具。\n\n您可以联系我们，要求查阅、更正或删除您的信息。"
+        }
+      }
+    }
+  ]
+}

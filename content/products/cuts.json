@@ -1,0 +1,131 @@
+{
+  "visible": true,
+  "position": 60,
+  "family": "industry",
+  "address": {
+    "fr": "vanille-cuts",
+    "en": "vanilla-cuts",
+    "zh": "vanilla-cuts"
+  },
+  "images": [
+    "/src/assets/img/cuts.jpg",
+    "/src/assets/img/cuts-2.jpg"
+  ],
+  "figures": {
+    "moisture": "15–22 %",
+    "length": "1–5 cm",
+    "vanillin": "1,4–1,8 %",
+    "shelf": "24"
+  },
+  "facts": [
+    "moisture",
+    "length",
+    "vanillin"
+  ],
+  "text": {
+    "fr": {
+      "name": "Vanille Cuts",
+      "grade": "Grade C",
+      "kind": "Morceaux de gousses",
+      "short": "Morceaux de gousses riches en arômes, pratiques à infuser ou à broyer.",
+      "intro": "Des morceaux de gousses naturellement riches en arômes, à un prix plus accessible que les gousses entières.",
+      "origin": "SAVA, Madagascar : Sambava, Antalaha, Vohémar, Andapa",
+      "packaging": "Sous vide alimentaire hermétique",
+      "method": "Morceaux de gousses saines, coupées à la récolte ou au tri",
+      "criteria": "100 % vanille, sans corps étrangers",
+      "whyTitle": "Le même parfum, sans payer l’apparence.",
+      "why": "Les Cuts proviennent de gousses saines, sectionnées à la récolte ou au calibrage. Leur séchage et leur affinage sont les mêmes que ceux des gousses entières.\n\nVous ne payez ni le tri au millimètre ni l’aspect. C’est un choix économique pour les poudres, les extraits et les boissons infusées.",
+      "usesTitle": "Pour l’infusion et le broyage.",
+      "audience": [
+        "Brasseries artisanales",
+        "Distilleries",
+        "Fabricants d’extraits",
+        "Marques d’infusions",
+        "Herboristeries"
+      ]
+    },
+    "en": {
+      "name": "Vanilla Cuts",
+      "grade": "Grade C",
+      "kind": "Pod pieces",
+      "short": "Aroma-rich pod pieces, practical to infuse or grind.",
+      "intro": "Pod pieces naturally rich in aroma, at a more accessible price than whole pods.",
+      "origin": "SAVA, Madagascar: Sambava, Antalaha, Vohémar, Andapa",
+      "packaging": "Airtight, food-grade vacuum pack",
+      "method": "Pieces of sound pods, cut at harvest or during sorting",
+      "criteria": "100% vanilla, free of foreign matter",
+      "whyTitle": "The same aroma, without paying for looks.",
+      "why": "Cuts come from sound pods cut at harvest or during grading. They are dried and conditioned in the same way as whole pods.\n\nYou are not paying for precise sorting or appearance, which makes them an economical choice for powders, extracts and infused drinks.",
+      "usesTitle": "For infusing and grinding.",
+      "audience": [
+        "Craft breweries",
+        "Distilleries",
+        "Extract makers",
+        "Herbal tea brands",
+        "Herbalists"
+      ]
+    },
+    "zh": {
+      "name": "香草碎段",
+      "grade": "C 级",
+      "kind": "香草荚切段",
+      "short": "香气丰富的香草荚碎段，便于浸泡或研磨。",
+      "intro": "天然香气丰富的香草荚碎段，价格比整荚更实惠。",
+      "origin": "马达加斯加 SAVA 地区：桑巴瓦、安塔拉哈、武海马尔、安达帕",
+      "packaging": "食品级密封真空包装",
+      "method": "取自健康香草荚，在采收或分选时切段",
+      "criteria": "100% 香草，无异物",
+      "whyTitle": "同样的香气，不为外观买单。",
+      "why": "碎段来自采收或分级时切断的健康香草荚，干燥和陈化工艺与整荚相同。\n\n无需为精细分选和外观付费，是制作香草粉、提取物和浸泡饮品的经济之选。",
+      "usesTitle": "适合浸泡与研磨。",
+      "audience": [
+        "精酿啤酒厂",
+        "酿酒厂",
+        "提取物制造商",
+        "花草茶品牌",
+        "草本商店"
+      ]
+    }
+  },
+  "uses": [
+    {
+      "image": "/src/assets/img/use-cuve.jpg",
+      "title": {
+        "fr": "Infusion en cuve",
+        "en": "Tank infusion",
+        "zh": "罐内浸泡"
+      },
+      "description": {
+        "fr": "Infusion directe, sans préparation.",
+        "en": "Direct infusion, no preparation.",
+        "zh": "可直接浸泡，无需预处理。"
+      }
+    },
+    {
+      "image": "/src/assets/img/use-broyage.jpg",
+      "title": {
+        "fr": "Broyage",
+        "en": "Grinding",
+        "zh": "研磨"
+      },
+      "description": {
+        "fr": "Mélanges d’épices et poudres.",
+        "en": "Spice blends and powders.",
+        "zh": "混合香料和粉末。"
+      }
+    },
+    {
+      "image": "/src/assets/img/use-spiritueux.jpg",
+      "title": {
+        "fr": "Distillation et macération",
+        "en": "Distillation and maceration",
+        "zh": "蒸馏与浸渍"
+      },
+      "description": {
+        "fr": "Alcools et rhums arrangés.",
+        "en": "Spirits and infused rums.",
+        "zh": "烈酒和浸泡朗姆酒。"
+      }
+    }
+  ]
+}

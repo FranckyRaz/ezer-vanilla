@@ -1,0 +1,23 @@
+---
+import Img from '../components/Img.astro';
+import { tr, url, paragraphs, list } from '../lib/content.js';
+const { s, x, lang } = Astro.props;
+const images = list(s.images).filter((i) => i.image).slice(0, 2);
+---
+<section class:list={['section', { cream: s.background === 'cream' }]}>
+  <div class:list={['wrap', { split: images.length, rev: images.length && s.imageSide === 'right' }]}>
+    {images.length > 0 && <div class={images.length > 1 ? 'duo' : 'solo'}>
+      {images.map((i) => <Img src={i.image} alt={tr(i.alt, lang)} sizes="(max-width: 900px) 100vw, 560px" class={images.length > 1 ? undefined : 'tall'} />)}
+    </div>}
+    <div class:list={['prose', { measure: !images.length }]}>
+      {x.title && <h2>{x.title}</h2>}
+      {paragraphs(x.body).map((p) => <p>{p}</p>)}
+      {list(x.parts).map((p) => <>
+        {p.title && <h3>{p.title}</h3>}
+        {paragraphs(p.body).map((b) => <p>{b}</p>)}
+        {list(p.bullets).length > 0 && <ul class="ticks">{list(p.bullets).map((b) => <li>{b}</li>)}</ul>}
+      </>)}
+      {s.link && x.linkLabel && <a class="link" href={url(lang, 'page', s.link)}>{x.linkLabel}</a>}
+    </div>
+  </div>
+</section>

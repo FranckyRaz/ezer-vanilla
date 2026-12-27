@@ -1,0 +1,265 @@
+{
+  "visible": true,
+  "menu": true,
+  "position": 30,
+  "address": {
+    "fr": "savoir-faire",
+    "en": "know-how",
+    "zh": "know-how"
+  },
+  "text": {
+    "fr": {
+      "menu": "Savoir-faire",
+      "title": "Notre savoir-faire",
+      "lead": "La qualité ne tient pas seulement à l’origine. Elle se construit à chaque étape, du séchage au conditionnement.",
+      "description": "Échaudage, étuvage, séchage, affinage, tri et conditionnement : comment Ezer prépare sa vanille dans la région SAVA."
+    },
+    "en": {
+      "menu": "Know-how",
+      "title": "Our know-how",
+      "lead": "Quality is about more than origin. It is built at every stage, from drying to packing.",
+      "description": "Scalding, sweating, drying, conditioning, sorting and packing: how Ezer prepares its vanilla in the SAVA region."
+    },
+    "zh": {
+      "menu": "工艺",
+      "title": "我们的工艺",
+      "lead": "品质不仅取决于产地，更来自从干燥到包装的每一个步骤。",
+      "description": "杀青、发汗、干燥、陈化、分选与包装：了解 Ezer 在 SAVA 地区的香草加工工艺。"
+    }
+  },
+  "sections": [
+    {
+      "_block": "photo",
+      "image": "/src/assets/img/sechage-1.jpg",
+      "alt": {
+        "fr": "Vanille étalée au soleil pour le séchage",
+        "en": "Vanilla spread in the sun to dry",
+        "zh": "香草荚在阳光下晾晒"
+      }
+    },
+    {
+      "_block": "steps",
+      "text": {
+        "fr": {
+          "title": "La préparation, en quatre temps",
+          "items": [
+            {
+              "title": "Échaudage",
+              "description": "Un bain d’eau chaude contrôlé arrête la végétation de la gousse."
+            },
+            {
+              "title": "Étuvage",
+              "description": "Les gousses transpirent lentement en caisses de bois, sous des couvertures de laine."
+            },
+            {
+              "title": "Séchage",
+              "description": "Des semaines en alternance entre soleil du matin et ombre ventilée."
+            },
+            {
+              "title": "Affinage",
+              "description": "La maturation en caisses de bois développe pleinement les arômes."
+            }
+          ]
+        },
+        "en": {
+          "title": "Preparation in four stages",
+          "items": [
+            {
+              "title": "Scalding",
+              "description": "A controlled hot-water bath stops the pod from growing."
+            },
+            {
+              "title": "Sweating",
+              "description": "The pods sweat slowly in wooden boxes, under woollen blankets."
+            },
+            {
+              "title": "Drying",
+              "description": "Weeks of alternating between morning sun and ventilated shade."
+            },
+            {
+              "title": "Conditioning",
+              "description": "Maturing in wooden boxes brings out the full aroma."
+            }
+          ]
+        },
+        "zh": {
+          "title": "四道加工工序",
+          "items": [
+            {
+              "title": "杀青",
+              "description": "以控温热水浸烫，使香草荚停止生长。"
+            },
+            {
+              "title": "发汗",
+              "description": "香草荚置于木箱中，覆盖羊毛毯缓慢发汗。"
+            },
+            {
+              "title": "干燥",
+              "description": "数周内交替进行晨间日晒和通风阴干。"
+            },
+            {
+              "title": "陈化",
+              "description": "在木箱中熟成，使香气充分展现。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "_block": "text",
+      "background": "cream",
+      "imageSide": "left",
+      "images": [
+        {
+          "image": "/src/assets/img/controle.jpg",
+          "alt": {
+            "fr": "Calibrage de gousses de vanille",
+            "en": "Grading vanilla pods by size",
+            "zh": "按长度分级香草荚"
+          }
+        }
+      ],
+      "text": {
+        "fr": {
+          "title": "Le tri et le contrôle",
+          "body": "Chaque gousse est observée avant d’être conditionnée. Nous composons ainsi des lots cohérents, adaptés aux exigences de chaque client.",
+          "parts": [
+            {
+              "title": "Ce que nous vérifions",
+              "bullets": [
+                "Aspect",
+                "Souplesse",
+                "Calibre",
+                "Taux d’humidité",
+                "Caractéristiques aromatiques"
+              ]
+            },
+            {
+              "title": "Une origine connue",
+              "body": "Nous nous approvisionnons au plus près des producteurs de la SAVA, pour proposer des produits traçables et adaptés aux exigences des marchés internationaux."
+            },
+            {
+              "title": "Un conditionnement pensé pour le voyage",
+              "body": "Les gousses partent sous vide alimentaire hermétique. L’emballage protège le produit jusqu’à destination et facilite sa réception."
+            }
+          ]
+        },
+        "en": {
+          "title": "Sorting and checking",
+          "body": "Every pod is examined before packing. This lets us put together consistent lots suited to each customer’s requirements.",
+          "parts": [
+            {
+              "title": "What we check",
+              "bullets": [
+                "Appearance",
+                "Suppleness",
+                "Size",
+                "Moisture content",
+                "Aromatic character"
+              ]
+            },
+            {
+              "title": "A known origin",
+              "body": "We source as close as possible to growers in SAVA, to offer traceable products suited to the requirements of international markets."
+            },
+            {
+              "title": "Packed for the journey",
+              "body": "Pods leave in airtight, food-grade vacuum packs. The packaging protects the product to its destination and makes it easy to receive."
+            }
+          ]
+        },
+        "zh": {
+          "title": "分选与检查",
+          "body": "每根香草荚在包装前都经过检查，使各批次保持一致，并符合客户要求。",
+          "parts": [
+            {
+              "title": "检查项目",
+              "bullets": [
+                "外观",
+                "柔软度",
+                "规格",
+                "含水量",
+                "香气特征"
+              ]
+            },
+            {
+              "title": "来源可知",
+              "body": "我们尽可能就近向 SAVA 地区的种植者采购，提供可追溯、符合国际市场要求的产品。"
+            },
+            {
+              "title": "为长途运输而包装",
+              "body": "香草荚采用食品级密封真空包装，在运输途中保护产品，也便于收货。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "_block": "gallery",
+      "images": [
+        {
+          "image": "/src/assets/img/fleur.jpg",
+          "alt": {
+            "fr": "Fleurs de vanille sur la liane",
+            "en": "Vanilla flowers on the vine",
+            "zh": "藤蔓上的香草花"
+          }
+        },
+        {
+          "image": "/src/assets/img/pollinisation.jpg",
+          "alt": {
+            "fr": "Pollinisation à la main d’une fleur de vanille",
+            "en": "Hand pollination of a vanilla flower",
+            "zh": "手工为香草花授粉"
+          }
+        },
+        {
+          "image": "/src/assets/img/sechage-2.jpg",
+          "alt": {
+            "fr": "Rouleaux de vanille sous couvertures dans la cour de séchage",
+            "en": "Vanilla rolled in blankets in the drying yard",
+            "zh": "晾晒场中用毯子卷起的香草荚"
+          }
+        },
+        {
+          "image": "/src/assets/img/atelier-equipe.jpg",
+          "alt": {
+            "fr": "L’équipe trie les gousses de vanille",
+            "en": "The team sorting vanilla pods",
+            "zh": "团队正在分选香草荚"
+          }
+        },
+        {
+          "image": "/src/assets/img/bottes.jpg",
+          "alt": {
+            "fr": "Mise en botte de gousses de vanille",
+            "en": "Tying vanilla pods into bundles",
+            "zh": "将香草荚扎成束"
+          }
+        },
+        {
+          "image": "/src/assets/img/atelier-bottelage.jpg",
+          "alt": {
+            "fr": "Un employé rassemble des gousses en botte",
+            "en": "A worker gathers pods into a bundle",
+            "zh": "员工将香草荚扎成束"
+          }
+        }
+      ],
+      "text": {
+        "fr": {
+          "title": "En images, dans la SAVA"
+        },
+        "en": {
+          "title": "In pictures, in SAVA"
+        },
+        "zh": {
+          "title": "SAVA 产区影像"
+        }
+      }
+    },
+    {
+      "_block": "cta"
+    }
+  ]
+}

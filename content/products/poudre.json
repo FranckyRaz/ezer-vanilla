@@ -1,0 +1,135 @@
+{
+  "visible": true,
+  "position": 80,
+  "family": "processed",
+  "address": {
+    "fr": "poudre-vanille",
+    "en": "vanilla-powder",
+    "zh": "vanilla-powder"
+  },
+  "images": [
+    "/src/assets/img/poudre.jpg",
+    "/src/assets/img/poudre-2.jpg",
+    "/src/assets/img/poudre-3.jpg"
+  ],
+  "figures": {
+    "moisture": "< 10 %",
+    "vanillin": "1,2–1,8 %",
+    "grain": "300–500 µm",
+    "shelf": "24"
+  },
+  "facts": [
+    "grain",
+    "moisture",
+    "vanillin"
+  ],
+  "text": {
+    "fr": {
+      "name": "Poudre de vanille",
+      "grade": "100 % vanille",
+      "kind": "Gousses entières broyées",
+      "short": "Gousses entières finement moulues, sans sucre ni additif.",
+      "intro": "Obtenue par broyage fin de gousses séchées, elle s’incorpore de façon homogène aux mélanges secs, pâtes et préparations industrielles.",
+      "origin": "Madagascar",
+      "packaging": "Sous vide alimentaire hermétique",
+      "composition": "100 % gousses de vanille entières, sans résidu d’extraction",
+      "method": "Séchage poussé des gousses, puis broyage cryogénique ou mécanique",
+      "criteria": "Marron foncé à noire, sans sucre ajouté, support ni vanille épuisée",
+      "whyTitle": "Des gousses entières broyées, rien d’autre.",
+      "why": "Contrairement aux poudres dites « épuisées », issues des résidus d’extraction, la nôtre vient uniquement de gousses entières. Elle garde ainsi ses huiles et sa vanilline naturelle.\n\nSa finesse permet une incorporation régulière dans les pâtes, les chocolats et les boissons. Sans sucre, sans alcool, sans additif.",
+      "usesTitle": "Pour les formulations en poudre.",
+      "audience": [
+        "Fabricants de mélanges secs",
+        "Chocolateries",
+        "Biscuiteries",
+        "Torréfacteurs café et thé",
+        "Nutrition et protéines"
+      ]
+    },
+    "en": {
+      "name": "Vanilla Powder",
+      "grade": "100% vanilla",
+      "kind": "Whole ground pods",
+      "short": "Finely ground whole pods, with no sugar or additives.",
+      "intro": "Made by finely grinding dried pods, it blends evenly into dry mixes, doughs and industrial preparations.",
+      "origin": "Madagascar",
+      "packaging": "Airtight, food-grade vacuum pack",
+      "composition": "100% whole vanilla pods, no extraction residue",
+      "method": "Thorough drying of the pods, then cryogenic or mechanical grinding",
+      "criteria": "Dark brown to black, no added sugar, carrier or exhausted vanilla",
+      "whyTitle": "Whole ground pods, nothing else.",
+      "why": "Unlike “exhausted” powders made from extraction residue, ours comes only from whole pods, so it keeps its oils and natural vanillin.\n\nIts fine grind blends evenly into doughs, chocolate and drinks. No sugar, no alcohol, no additives.",
+      "usesTitle": "For powder formulations.",
+      "audience": [
+        "Dry-mix manufacturers",
+        "Chocolate makers",
+        "Biscuit makers",
+        "Coffee and tea roasters",
+        "Nutrition and protein brands"
+      ]
+    },
+    "zh": {
+      "name": "香草粉",
+      "grade": "100% 香草",
+      "kind": "整荚研磨",
+      "short": "整荚细磨，不含糖和添加剂。",
+      "intro": "由干燥香草荚细磨而成，可均匀混入干粉、面团和工业配方。",
+      "origin": "马达加斯加",
+      "packaging": "食品级密封真空包装",
+      "composition": "100% 整根香草荚，不含提取残渣",
+      "method": "香草荚充分干燥后，低温或机械研磨",
+      "criteria": "深褐色至黑色，不添加糖、载体或提取后的香草渣",
+      "whyTitle": "只有研磨整荚，别无其他。",
+      "why": "不同于用提取残渣制成的香草粉，我们只使用整根香草荚，因此保留了油脂和天然香兰素。\n\n粉质细腻，可均匀混入面团、巧克力和饮品。不含糖、酒精和添加剂。",
+      "usesTitle": "适合粉状配方。",
+      "audience": [
+        "预拌粉制造商",
+        "巧克力制造商",
+        "饼干厂",
+        "咖啡与茶烘焙商",
+        "营养与蛋白产品"
+      ]
+    }
+  },
+  "uses": [
+    {
+      "image": "/src/assets/img/use-poudres.jpg",
+      "title": {
+        "fr": "Mélanges et saupoudrage",
+        "en": "Blends and dusting",
+        "zh": "混合与撒粉"
+      },
+      "description": {
+        "fr": "Formulations en poudre et finitions.",
+        "en": "Powder formulations and finishing.",
+        "zh": "粉状配方和表面装饰。"
+      }
+    },
+    {
+      "image": "/src/assets/img/use-chocolat.jpg",
+      "title": {
+        "fr": "Pâtes sèches et chocolats",
+        "en": "Dry doughs and chocolate",
+        "zh": "干面团与巧克力"
+      },
+      "description": {
+        "fr": "Biscuits et chocolats bean-to-bar.",
+        "en": "Biscuits and bean-to-bar chocolate.",
+        "zh": "饼干和 bean-to-bar 巧克力。"
+      }
+    },
+    {
+      "image": "/src/assets/img/use-boisson.jpg",
+      "title": {
+        "fr": "Boissons instantanées",
+        "en": "Instant drinks",
+        "zh": "速溶饮品"
+      },
+      "description": {
+        "fr": "Arôme sans apport d’humidité.",
+        "en": "Aroma without added moisture.",
+        "zh": "增香而不增加水分。"
+      }
+    }
+  ]
+}

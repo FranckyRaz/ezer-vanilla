@@ -1,0 +1,132 @@
+{
+  "visible": true,
+  "position": 70,
+  "family": "industry",
+  "address": {
+    "fr": "vanille-extraction",
+    "en": "vanilla-extract",
+    "zh": "vanilla-extract"
+  },
+  "images": [
+    "/src/assets/img/extraction.jpg"
+  ],
+  "figures": {
+    "moisture": "15–25 %",
+    "vanillin": "> 1,5 %",
+    "shelf": "24–36"
+  },
+  "facts": [
+    "moisture",
+    "vanillin",
+    "shelf"
+  ],
+  "text": {
+    "fr": {
+      "name": "Vanille d’extraction",
+      "grade": "Industrie",
+      "kind": "Gousses courtes, fendues ou brisées",
+      "short": "Matière première sélectionnée pour son rendement en extraction.",
+      "intro": "Une vanille sélectionnée pour sa teneur en vanilline et sa capacité à libérer ses composés aromatiques dans le solvant ou l’alcool.",
+      "origin": "SAVA, Madagascar : Sambava, Antalaha, Vohémar, Andapa",
+      "packaging": "Sous vide alimentaire hermétique",
+      "method": "Séchage optimisé pour la libération des précurseurs d’arômes",
+      "criteria": "Évaluée sur le rendement en extrait (Brix, % d’extrait sec) et la solubilité des résines",
+      "lengthText": "Tout calibre (gousses courtes, brisées ou coupées)",
+      "whyTitle": "Une matière première pensée pour vos cuves.",
+      "why": "Là où le marché Gourmet demande de grandes gousses parfaites, cette référence réunit des gousses courtes, légèrement fendues ou brisées, préparées pour la macération.\n\nL’humidité est ajustée selon la demande de l’extracteur, pour un rendement régulier d’un lot à l’autre.",
+      "usesTitle": "Pour l’industrie de l’extraction.",
+      "audience": [
+        "Industriels des arômes",
+        "Unités d’extraction",
+        "Chimie verte",
+        "Laboratoires CO₂",
+        "Cosmétique"
+      ]
+    },
+    "en": {
+      "name": "Extraction Vanilla",
+      "grade": "Industrial",
+      "kind": "Short, split or broken pods",
+      "short": "Raw material selected for its extraction yield.",
+      "intro": "A vanilla selected for its vanillin content and its ability to release aromatic compounds into solvent or alcohol.",
+      "origin": "SAVA, Madagascar: Sambava, Antalaha, Vohémar, Andapa",
+      "packaging": "Airtight, food-grade vacuum pack",
+      "method": "Drying optimised to release aroma precursors",
+      "criteria": "Assessed on extract yield (Brix, % dry extract) and resin solubility",
+      "lengthText": "All sizes (short, broken or cut pods)",
+      "whyTitle": "A raw material designed for your tanks.",
+      "why": "Where the Gourmet market calls for long, perfect pods, this product brings together short, slightly split or broken pods prepared for maceration.\n\nMoisture is adjusted to the extractor’s request, for a consistent yield from lot to lot.",
+      "usesTitle": "For the extraction industry.",
+      "audience": [
+        "Flavour manufacturers",
+        "Extraction plants",
+        "Green chemistry",
+        "CO₂ laboratories",
+        "Cosmetics"
+      ]
+    },
+    "zh": {
+      "name": "提取用香草荚",
+      "grade": "工业级",
+      "kind": "短荚、开裂或断裂荚",
+      "short": "按提取得率筛选的原料。",
+      "intro": "根据香兰素含量以及在溶剂或酒精中释放芳香物质的能力进行筛选。",
+      "origin": "马达加斯加 SAVA 地区：桑巴瓦、安塔拉哈、武海马尔、安达帕",
+      "packaging": "食品级密封真空包装",
+      "method": "优化干燥，促进香气前体释放",
+      "criteria": "以提取得率（白利糖度、干提取物百分比）和树脂溶解性评估",
+      "lengthText": "各种长度（短荚、断荚或切段）",
+      "whyTitle": "为您的提取罐准备的原料。",
+      "why": "美食级市场需要修长完美的香草荚，而本产品汇集短荚、轻微开裂或断裂的香草荚，专为浸渍而制备。\n\n含水量可按提取商要求调整，使各批次得率保持稳定。",
+      "usesTitle": "适合提取行业。",
+      "audience": [
+        "香精香料企业",
+        "提取工厂",
+        "绿色化学",
+        "CO₂ 萃取实验室",
+        "化妆品"
+      ]
+    }
+  },
+  "uses": [
+    {
+      "image": "/src/assets/img/use-cuve.jpg",
+      "title": {
+        "fr": "Extraction hydro-alcoolique",
+        "en": "Hydroalcoholic extraction",
+        "zh": "水醇提取"
+      },
+      "description": {
+        "fr": "Extraction poussée à l’eau et à l’alcool.",
+        "en": "Deep extraction with water and alcohol.",
+        "zh": "以水和酒精进行深度提取。"
+      }
+    },
+    {
+      "image": "/src/assets/img/use-oleoresine.jpg",
+      "title": {
+        "fr": "Oléorésines",
+        "en": "Oleoresins",
+        "zh": "油树脂"
+      },
+      "description": {
+        "fr": "Fabrication d’oléorésines de vanille.",
+        "en": "Production of vanilla oleoresins.",
+        "zh": "生产香草油树脂。"
+      }
+    },
+    {
+      "image": "/src/assets/img/use-parfumerie.jpg",
+      "title": {
+        "fr": "Parfumerie et cosmétique",
+        "en": "Perfumery and cosmetics",
+        "zh": "香水与化妆品"
+      },
+      "description": {
+        "fr": "Extraits et arômes concentrés pour professionnels.",
+        "en": "Concentrated extracts and flavourings for professionals.",
+        "zh": "面向专业客户的浓缩提取物和香精。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+---
+import { texts, products, productText, detail, url, tr, list } from '../lib/content.js';
+const { x, lang } = Astro.props;
+const t = texts(lang);
+const keys = ['moisture', 'length', 'vanillin'];
+const rows = products.filter((p) => keys.some((k) => detail(p, k, lang)));
+---
+<section class="section cream">
+  <div class="wrap">
+    <h2 id="compare">{x.title}</h2>
+    <div class="scroll" tabindex="0" role="region" aria-labelledby="compare">
+      <table>
+        <thead><tr><th scope="col">{t.product.product}</th><th scope="col">{t.product.grade}</th>{keys.map((k) => <th scope="col">{t.specs[k]}</th>)}<th scope="col">{t.product.best}</th></tr></thead>
+        <tbody>
+          {rows.map((p) => (
+            <tr>
+              <th scope="row"><a href={url(lang, 'product', p.id)}>{productText(p, lang).name}</a></th>
+              <td>{productText(p, lang).grade}</td>
+              {keys.map((k) => <td>{detail(p, k, lang) || '–'}</td>)}
+              <td>{tr(list(p.uses)[0]?.title, lang)}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>

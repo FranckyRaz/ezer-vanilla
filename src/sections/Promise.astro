@@ -1,0 +1,10 @@
+---
+import { settings, list } from '../lib/content.js';
+const { x } = Astro.props;
+---
+<section class="section green">
+  <div class="wrap two">
+    <div><h2>{x.title}</h2>{x.statement && <p class="big-text">{x.statement}</p>}{settings.slogan && <p class="slogan">{settings.slogan}</p>}</div>
+    <ul class="ticks">{list(x.bullets).map((p) => <li>{p}</li>)}</ul>
+  </div>
+</section>

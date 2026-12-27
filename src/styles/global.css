@@ -71,6 +71,7 @@ a { color: var(--green-dark); text-underline-offset: .25em; }
 .prose h2 { margin-bottom: 1.4rem; }
 .prose h3 { margin: 2rem 0 .6rem; }
 .prose .link { display: inline-block; margin-top: 1.6rem; }
+.split.rev > :first-child { order: 1; }
 .tall { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--r); }
 .duo { display: grid; grid-template-columns: 1.6fr 1fr; gap: var(--gap); align-items: end; }
 .duo img { width: 100%; object-fit: cover; border-radius: var(--r); aspect-ratio: 3 / 4; }
@@ -90,6 +91,7 @@ a { color: var(--green-dark); text-underline-offset: .25em; }
 .card-body { display: flex; flex-direction: column; flex: 1; gap: .55rem; padding: 1.3rem 1.4rem 1.4rem; }
 .card-text { font-size: .97rem; line-height: 1.6; color: var(--soft); }
 .more { margin-top: auto; padding-top: .3rem; font-weight: 600; font-size: .95rem; color: var(--green-dark); text-decoration: underline 2px var(--caramel); text-underline-offset: .3em; }
+.hero h2 { color: inherit; }
 .note { margin-top: 2.4rem; max-width: 75ch; }
 
 .steps { counter-reset: s; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 2rem var(--gap); margin-top: 2.2rem; }
@@ -143,7 +145,7 @@ td { font-variant-numeric: tabular-nums; }
 .sheet dl { margin-top: 1.6rem; }
 .sheet dl div { display: grid; grid-template-columns: minmax(130px, 1fr) 3fr; gap: 1.5rem; padding: .95rem 0; border-top: 1px solid var(--line); }
 .sheet dt { color: var(--green-dark); font-weight: 600; }
-.legal { padding-bottom: 5rem; max-width: 900px; }
+.legal dl { max-width: 900px; }
 .legal h2:not(:first-child) { margin: 3rem 0 1.2rem; }
 .todo { color: var(--rust); }
 .uses .grid { margin-top: 2rem; }
@@ -196,8 +198,7 @@ aside dt { color: var(--soft); font-size: .93rem; }
 @media (max-width: 900px) {
   .split, .product, .quote, .why, .two { grid-template-columns: 1fr; }
   .split .tall { aspect-ratio: 4 / 3; }
-  .split.rev .tall { order: -1; }
-  .split.rev > picture { order: -1; }
+  .split.rev > :first-child { order: 0; }
   .burger { display: block; padding: .5rem 1.1rem; border: 1.5px solid var(--green); border-radius: 99px; background: none; color: var(--green-dark); font: 600 .95rem var(--sans); cursor: pointer; }
   .nav { display: none; position: absolute; inset: 100% 0 auto; flex-direction: column; align-items: flex-start; gap: 1.3rem; padding: 1.3rem 1.25rem 1.8rem; background: #fff; border-bottom: 1px solid var(--line); }
   .nav-open .nav { display: flex; }

@@ -1,0 +1,10 @@
+---
+import { list } from '../lib/content.js';
+const { x } = Astro.props;
+---
+<section class="section green">
+  <div class="wrap why">
+    <h2>{x.title}</h2>
+    <dl>{list(x.items).map((i) => <div><dt>{i.title}</dt><dd>{i.description}</dd></div>)}</dl>
+  </div>
+</section>

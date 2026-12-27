@@ -6,18 +6,19 @@ import '../styles/global.css';
 import Img from '../components/Img.astro';
 import { getImage } from 'astro:assets';
 import ogFile from '../assets/img/hero.jpg';
-import { ui } from '../data/ui.js';
-import { site } from '../data/site.js';
-import { langs, htmlLang, base, url } from '../data/routes.js';
-const { lang, page, id, title, desc, notFound = false } = Astro.props;
-const t = ui[lang];
-const abs = (l) => new URL(url(l, page, id), Astro.site).href;
+import { settings, social, texts, pages, tr, langs, htmlLang, base, url, quoteUrl } from '../lib/content.js';
+const { lang, kind, id, title, desc, notFound = false } = Astro.props;
+const t = texts(lang);
+const abs = (l) => new URL(url(l, kind, id), Astro.site).href;
 const og = await getImage({ src: ogFile, width: 1200, height: 630, fit: 'cover', format: 'jpg' });
 const names = { fr: 'Français', en: 'English', zh: '中文' };
-const tel = 'tel:' + site.phone.replace(/\s/g, '');
-const nav = ['products', 'knowhow', 'about'];
-const current = page === 'product' ? 'products' : page;
-const org = { '@context': 'https://schema.org', '@type': 'Organization', name: 'Ezer Vanilla', url: Astro.site.href, telephone: site.phone, address: site.address, sameAs: Object.values(site.social) };
+const tel = 'tel:' + (settings.phone ?? '').replace(/[^+\d]/g, '');
+const whatsapp = (settings.whatsapp ?? '').replace(/\D/g, '');
+const label = (p) => tr(p.text, lang)?.menu || tr(p.text, lang)?.title || p.id;
+const nav = pages.filter((p) => p.menu);
+const legal = pages.find((p) => p.id === 'legal');
+const current = kind === 'product' ? 'products' : id;
+const org = { '@context': 'https://schema.org', '@type': 'Organization', name: 'Ezer Vanilla', url: Astro.site.href, telephone: settings.phone, address: settings.address, sameAs: social.map((x) => x.url) };
 ---
 <!doctype html>
 <html lang={htmlLang[lang]}>
@@ -26,7 +27,7 @@ const org = { '@context': 'https://schema.org', '@type': 'Organization', name: '
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title} | Ezer Vanilla</title>
     <meta name="description" content={desc} />
-    {(!site.live || notFound) && <meta name="robots" content="noindex" />}
+    {(!settings.live || notFound) && <meta name="robots" content="noindex" />}
     {!notFound && <>
       <link rel="canonical" href={abs(lang)} />
       {langs.map((l) => <link rel="alternate" hreflang={htmlLang[l]} href={abs(l)} />)}
@@ -43,19 +44,19 @@ const org = { '@context': 'https://schema.org', '@type': 'Organization', name: '
     <script type="application/ld+json" is:inline set:html={JSON.stringify(org)} />
   </head>
   <body>
-    <a class="skip" href="#main">{t.skip}</a>
+    <a class="skip" href="#main">{t.buttons.skip}</a>
     <header class="top">
       <div class="wrap top-in">
-        <a class="logo" href={url(lang, 'home')} aria-label="Ezer Vanilla"><Img name="logo" alt="Ezer Vanilla" widths={[251]} sizes="84px" eager /></a>
-        <button class="burger" aria-expanded="false" aria-controls="nav" data-open={t.menu} data-close={t.close}>{t.menu}</button>
+        <a class="logo" href={url(lang, 'page', 'home')} aria-label="Ezer Vanilla"><Img src={settings.logo} alt="Ezer Vanilla" widths={[251]} sizes="84px" eager /></a>
+        <button class="burger" aria-expanded="false" aria-controls="nav" data-open={t.buttons.menu} data-close={t.buttons.close}>{t.buttons.menu}</button>
         <div class="nav" id="nav">
-          <nav aria-label={t.menu}>
-            {nav.map((n) => <a href={url(lang, n)} aria-current={n === current ? 'page' : undefined}>{t.nav[n]}</a>)}
+          <nav aria-label={t.buttons.menu}>
+            {nav.map((n) => <a href={url(lang, 'page', n.id)} aria-current={n.id === current ? 'page' : undefined}>{label(n)}</a>)}
           </nav>
-          <div class="langs" role="group" aria-label={t.language}>
-            {langs.map((l) => <a href={url(l, page, id)} lang={htmlLang[l]} hreflang={htmlLang[l]} aria-label={names[l]} aria-current={l === lang ? 'true' : undefined}>{l === 'zh' ? '中文' : l.toUpperCase()}</a>)}
+          <div class="langs" role="group" aria-label={t.buttons.language}>
+            {langs.map((l) => <a href={url(l, kind, id)} lang={htmlLang[l]} hreflang={htmlLang[l]} aria-label={names[l]} aria-current={l === lang ? 'true' : undefined}>{l === 'zh' ? '中文' : l.toUpperCase()}</a>)}
           </div>
-          <a class="btn" href={url(lang, 'quote')}>{t.quote}</a>
+          <a class="btn" href={quoteUrl(lang)}>{t.buttons.quote}</a>
         </div>
       </div>
     </header>
@@ -63,28 +64,28 @@ const org = { '@context': 'https://schema.org', '@type': 'Organization', name: '
     <footer class="foot">
       <div class="wrap foot-in">
         <div>
-          <Img name="logo" alt="Ezer Vanilla" widths={[251]} sizes="110px" class="foot-logo" />
-          <p>{t.footer}</p>
-          <p class="slogan" lang="en">{site.slogan}</p>
+          <Img src={settings.logo} alt="Ezer Vanilla" widths={[251]} sizes="110px" class="foot-logo" />
+          <p>{t.footer.tagline}</p>
+          {settings.slogan && <p class="slogan">{settings.slogan}</p>}
         </div>
         <div>
-          <h2>{t.explore}</h2>
-          <ul>{nav.map((n) => <li><a href={url(lang, n)}>{t.nav[n]}</a></li>)}<li><a href={url(lang, 'legal')}>{t.legal.title}</a></li></ul>
+          <h2>{t.footer.explore}</h2>
+          <ul>{nav.map((n) => <li><a href={url(lang, 'page', n.id)}>{label(n)}</a></li>)}{legal && <li><a href={url(lang, 'page', 'legal')}>{label(legal)}</a></li>}</ul>
         </div>
         <div>
-          <h2>{t.contact}</h2>
+          <h2>{t.footer.contact}</h2>
           <ul>
-            <li><a href={tel}>{site.phone}</a></li>
-            {site.email && <li><a href={`mailto:${site.email}`}>{site.email}</a></li>}
-            {site.whatsapp && <li><a href={`https://wa.me/${site.whatsapp}`}>WhatsApp</a></li>}
-            <li>{site.address}</li>
-            <li>{site.hours} ({t.form.hoursNote})</li>
+            {settings.phone && <li><a href={tel}>{settings.phone}</a></li>}
+            {settings.email && <li><a href={`mailto:${settings.email}`}>{settings.email}</a></li>}
+            {whatsapp && <li><a href={`https://wa.me/${whatsapp}`}>WhatsApp</a></li>}
+            {settings.address && <li>{settings.address}</li>}
+            {settings.hours && <li>{settings.hours} ({t.form.hoursNote})</li>}
           </ul>
         </div>
       </div>
       <div class="wrap foot-end">
         <span>© {new Date().getFullYear()} Ezer Vanilla</span>
-        <span class="social">{Object.entries(site.social).map(([n, h]) => <a href={h} rel="noopener">{n}</a>)}</span>
+        <span class="social">{social.map((x) => <a href={x.url} rel="noopener">{x.name}</a>)}</span>
       </div>
     </footer>
     <script>

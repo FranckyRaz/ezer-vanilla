@@ -1,0 +1,15 @@
+---
+import Img from '../components/Img.astro';
+import { tr, url, list } from '../lib/content.js';
+const { s, x, lang } = Astro.props;
+---
+<section class="section">
+  <div class:list={['wrap', { 'split rev': s.image }]}>
+    {s.image && <div class="solo"><Img src={s.image} alt={tr(s.alt, lang)} sizes="(max-width: 900px) 100vw, 560px" class="tall" /></div>}
+    <div class:list={{ prose: s.image }}>
+      <h2>{x.title}</h2>
+      <ol class="steps">{list(x.items).map((i) => <li><h3>{i.title}</h3><p>{i.description}</p></li>)}</ol>
+      {s.link && x.linkLabel && <a class="link" href={url(lang, 'page', s.link)}>{x.linkLabel}</a>}
+    </div>
+  </div>
+</section>

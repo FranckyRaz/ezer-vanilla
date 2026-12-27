@@ -1,0 +1,74 @@
+{
+  "visible": true,
+  "menu": true,
+  "position": 20,
+  "address": {
+    "fr": "nos-produits",
+    "en": "products",
+    "zh": "products"
+  },
+  "text": {
+    "fr": {
+      "menu": "Nos produits",
+      "title": "Nos produits",
+      "lead": "Nos vanilles de Madagascar, de la gousse Gourmet à la poudre. Comparez-les ou ouvrez une fiche pour le détail.",
+      "description": "Vanilles noires, rouges, cuts, extraction, poudre, pâte et caviar de vanille de Madagascar. Comparez humidité, longueur et vanilline."
+    },
+    "en": {
+      "menu": "Products",
+      "title": "Our products",
+      "lead": "Our Madagascar vanilla, from Gourmet pods to powder. Compare them, or open a product for details.",
+      "description": "Black and red vanilla pods, cuts, extraction vanilla, powder, paste and caviar from Madagascar. Compare moisture, length and vanillin."
+    },
+    "zh": {
+      "menu": "产品",
+      "title": "我们的产品",
+      "lead": "我们的马达加斯加香草产品，从美食级香草荚到香草粉。可直接比较，或打开产品页查看详情。",
+      "description": "马达加斯加黑香草荚、红香草荚、碎段、提取用香草、香草粉、香草酱和香草籽。比较含水量、长度和香兰素。"
+    }
+  },
+  "sections": [
+    {
+      "_block": "catalogue"
+    },
+    {
+      "_block": "text",
+      "background": "white",
+      "link": "contact",
+      "text": {
+        "fr": {
+          "title": "Épices de Madagascar",
+          "body": "Nous exportons aussi des épices de Madagascar. Dites-nous ce que vous cherchez : nous vous indiquerons les disponibilités.",
+          "linkLabel": "Demander un devis"
+        },
+        "en": {
+          "title": "Spices from Madagascar",
+          "body": "We also export spices from Madagascar. Tell us what you are looking for and we will let you know what is available.",
+          "linkLabel": "Request a quote"
+        },
+        "zh": {
+          "title": "马达加斯加香料",
+          "body": "我们也出口马达加斯加香料。请告诉我们您的需求，我们会告知供货情况。",
+          "linkLabel": "索取报价"
+        }
+      }
+    },
+    {
+      "_block": "comparison",
+      "text": {
+        "fr": {
+          "title": "Comparer les vanilles"
+        },
+        "en": {
+          "title": "Compare our vanillas"
+        },
+        "zh": {
+          "title": "产品对比"
+        }
+      }
+    },
+    {
+      "_block": "cta"
+    }
+  ]
+}

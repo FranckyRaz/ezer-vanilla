@@ -1,0 +1,127 @@
+{
+  "visible": true,
+  "position": 30,
+  "family": "pods",
+  "address": {
+    "fr": "vanille-rouge-europe",
+    "en": "vanilla-red-europe",
+    "zh": "vanilla-red-europe"
+  },
+  "images": [
+    "/src/assets/img/rouge-europe.jpg"
+  ],
+  "figures": {
+    "moisture": "20–25 %",
+    "length": "12–18 cm",
+    "vanillin": "1,2–2,2 %",
+    "shelf": "24"
+  },
+  "facts": [
+    "moisture",
+    "length",
+    "vanillin"
+  ],
+  "text": {
+    "fr": {
+      "name": "Vanille Rouge Europe",
+      "grade": "Grade B",
+      "kind": "Gousse semi-sèche, rouge à marron",
+      "short": "Gousses semi-sèches, calibrées pour les ateliers de transformation européens.",
+      "intro": "Une vanille semi-sèche, calibrée pour les besoins des ateliers de transformation agroalimentaire européens.",
+      "origin": "SAVA, Madagascar : Sambava, Antalaha, Vohémar, Andapa",
+      "packaging": "Sous vide alimentaire hermétique",
+      "method": "Séchage au soleil maîtrisé et affinage court",
+      "criteria": "Rougeâtre à brune, semi-souple à rigide",
+      "whyTitle": "Le juste milieu entre souplesse et conservation.",
+      "why": "Plus sèche que la Gourmet, moins rigide que la Rouge US : le séchage est arrêté au moment où la gousse garde juste assez de souplesse pour être travaillée en atelier mécanisé.\n\nElle se broie et s’infuse facilement, avec un profil aromatique complet et chaleureux.",
+      "usesTitle": "Pour les ateliers de transformation.",
+      "audience": [
+        "Biscuiteries industrielles",
+        "Transformateurs agroalimentaires",
+        "Centrales d’achat",
+        "Aromaticiens"
+      ]
+    },
+    "en": {
+      "name": "Red Vanilla, Europe",
+      "grade": "Grade B",
+      "kind": "Semi-dry pod, red to brown",
+      "short": "Semi-dry pods graded for European processing facilities.",
+      "intro": "A semi-dry vanilla graded for the needs of European food processors.",
+      "origin": "SAVA, Madagascar: Sambava, Antalaha, Vohémar, Andapa",
+      "packaging": "Airtight, food-grade vacuum pack",
+      "method": "Controlled sun drying and short conditioning",
+      "criteria": "Reddish to brown, semi-supple to firm",
+      "whyTitle": "The middle ground between suppleness and shelf life.",
+      "why": "Drier than Gourmet, less rigid than Red US: drying stops when the pod is still just supple enough to handle on mechanised lines.\n\nIt grinds and infuses easily, with a full, warm aromatic profile.",
+      "usesTitle": "For processing facilities.",
+      "audience": [
+        "Industrial biscuit makers",
+        "Food processors",
+        "Purchasing groups",
+        "Flavourists"
+      ]
+    },
+    "zh": {
+      "name": "红香草荚（欧洲规格）",
+      "grade": "B 级",
+      "kind": "半干，红色至棕色",
+      "short": "半干香草荚，按欧洲加工企业需求分级。",
+      "intro": "半干香草荚，按欧洲食品加工企业的需求进行分级。",
+      "origin": "马达加斯加 SAVA 地区：桑巴瓦、安塔拉哈、武海马尔、安达帕",
+      "packaging": "食品级密封真空包装",
+      "method": "控制日晒干燥，短期陈化",
+      "criteria": "红褐色至棕色，半柔软至偏硬",
+      "whyTitle": "在柔软度与保存性之间取得平衡。",
+      "why": "比美食级更干，又不像美国规格那样坚硬：干燥恰好停在荚体仍可用于机械化加工的程度。\n\n易于研磨和浸提，香气完整而温暖。",
+      "usesTitle": "适合加工车间。",
+      "audience": [
+        "工业饼干厂",
+        "食品加工企业",
+        "采购集团",
+        "调香企业"
+      ]
+    }
+  },
+  "uses": [
+    {
+      "image": "/src/assets/img/use-cuve.jpg",
+      "title": {
+        "fr": "Extraction en cuve",
+        "en": "Tank extraction",
+        "zh": "罐式提取"
+      },
+      "description": {
+        "fr": "Bases aromatiques obtenues en cuve.",
+        "en": "Aromatic bases produced in tanks.",
+        "zh": "以罐式工艺制备芳香基料。"
+      }
+    },
+    {
+      "image": "/src/assets/img/use-broyage.jpg",
+      "title": {
+        "fr": "Broyage industriel",
+        "en": "Industrial grinding",
+        "zh": "工业研磨"
+      },
+      "description": {
+        "fr": "Pâtes et poudres industrielles.",
+        "en": "Industrial pastes and powders.",
+        "zh": "用于工业香草酱和香草粉。"
+      }
+    },
+    {
+      "image": "/src/assets/img/use-aromatisation.jpg",
+      "title": {
+        "fr": "Aromatisation",
+        "en": "Flavouring",
+        "zh": "调味"
+      },
+      "description": {
+        "fr": "Laitages, yaourts et pré-mélanges de boulangerie.",
+        "en": "Dairy, yoghurt and bakery premixes.",
+        "zh": "乳制品、酸奶和烘焙预拌粉。"
+      }
+    }
+  ]
+}

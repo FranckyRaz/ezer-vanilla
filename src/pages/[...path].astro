@@ -1,20 +1,12 @@
 ---
-import Home from '../views/Home.astro';
-import Products from '../views/Products.astro';
-import Product from '../views/Product.astro';
-import KnowHow from '../views/KnowHow.astro';
-import About from '../views/About.astro';
-import Quote from '../views/Quote.astro';
-import Legal from '../views/Legal.astro';
-import { allRoutes, path } from '../data/routes.js';
+import Page from '../components/Page.astro';
+import Product from '../components/Product.astro';
+import { allRoutes, path } from '../lib/content.js';
 
 export function getStaticPaths() {
-  return allRoutes().map((r) => ({
-    params: { path: path(r.lang, r.page, r.id) || undefined },
-    props: r,
-  }));
+  return allRoutes().map((r) => ({ params: { path: path(r.lang, r.kind, r.id) || undefined }, props: r }));
 }
-const { lang, page, id } = Astro.props;
-const View = { home: Home, products: Products, product: Product, knowhow: KnowHow, about: About, quote: Quote, legal: Legal }[page];
+const { lang, kind, id } = Astro.props;
+const View = kind === 'product' ? Product : Page;
 ---
 <View {lang} {id} />

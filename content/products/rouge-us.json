@@ -1,0 +1,128 @@
+{
+  "visible": true,
+  "position": 40,
+  "family": "pods",
+  "address": {
+    "fr": "vanille-rouge-us",
+    "en": "vanilla-red-us",
+    "zh": "vanilla-red-us"
+  },
+  "images": [
+    "/src/assets/img/rouge-us.jpg",
+    "/src/assets/img/rouge-us-2.jpg"
+  ],
+  "figures": {
+    "moisture": "< 20 %",
+    "length": "10–16 cm",
+    "vanillin": "1,2–2,2 %",
+    "shelf": "24–36"
+  },
+  "facts": [
+    "moisture",
+    "length",
+    "vanillin"
+  ],
+  "text": {
+    "fr": {
+      "name": "Vanille Rouge US",
+      "grade": "Grade B",
+      "kind": "Gousse sèche, rouge à brune",
+      "short": "Gousses sèches et concentrées, destinées à l’extraction à grande échelle.",
+      "intro": "Une gousse peu humide et concentrée, séchée plus longtemps pour optimiser les coûts d’extraction.",
+      "origin": "SAVA, Madagascar : Sambava, Antalaha, Vohémar, Andapa",
+      "packaging": "Sous vide alimentaire hermétique",
+      "method": "Séchage prolongé au soleil pour réduire l’eau",
+      "criteria": "Rougeâtre, rigide, longueurs non uniformes",
+      "whyTitle": "Séchée en profondeur pour l’extraction.",
+      "why": "Un séchage prolongé amène l’humidité sous 20 % et donne à la gousse sa couleur rousse et sa rigidité.\n\nVous achetez moins d’eau et davantage de matière aromatique au kilo. La faible humidité facilite aussi le transport maritime et la conservation.",
+      "usesTitle": "Pour l’extraction à grande échelle.",
+      "audience": [
+        "Fabricants d’arômes naturels",
+        "Industriels de l’extraction",
+        "Groupes agroalimentaires",
+        "Distilleries"
+      ]
+    },
+    "en": {
+      "name": "Red Vanilla, US",
+      "grade": "Grade B",
+      "kind": "Dry pod, red to brown",
+      "short": "Dry, concentrated pods for large-scale extraction.",
+      "intro": "A low-moisture, concentrated pod, dried for longer to keep extraction costs down.",
+      "origin": "SAVA, Madagascar: Sambava, Antalaha, Vohémar, Andapa",
+      "packaging": "Airtight, food-grade vacuum pack",
+      "method": "Extended sun drying to reduce water content",
+      "criteria": "Reddish, rigid, mixed lengths",
+      "whyTitle": "Dried deeply for extraction.",
+      "why": "Extended drying brings moisture below 20% and gives the pod its russet colour and firmness.\n\nYou buy less water and more aromatic matter per kilo. Low moisture also makes sea freight and storage easier.",
+      "usesTitle": "For large-scale extraction.",
+      "audience": [
+        "Natural flavour houses",
+        "Extraction companies",
+        "Food groups",
+        "Distilleries"
+      ]
+    },
+    "zh": {
+      "name": "红香草荚（美国规格）",
+      "grade": "B 级",
+      "kind": "干燥，红色至棕色",
+      "short": "干燥浓缩，适合大规模提取。",
+      "intro": "含水量低、香气浓缩，经更长时间干燥，有助于控制提取成本。",
+      "origin": "马达加斯加 SAVA 地区：桑巴瓦、安塔拉哈、武海马尔、安达帕",
+      "packaging": "食品级密封真空包装",
+      "method": "延长日晒以降低含水量",
+      "criteria": "红褐色，质地坚硬，长度不一",
+      "whyTitle": "深度干燥，专为提取。",
+      "why": "长时间干燥使含水量降至 20% 以下，形成特有的红褐色和坚硬质地。\n\n每公斤水分更少、芳香物质更多。低含水量也便于海运和储存。",
+      "usesTitle": "适合大规模提取。",
+      "audience": [
+        "天然香料企业",
+        "提取企业",
+        "食品集团",
+        "酿酒厂"
+      ]
+    }
+  },
+  "uses": [
+    {
+      "image": "/src/assets/img/use-cuve.jpg",
+      "title": {
+        "fr": "Extraction hydro-alcoolique",
+        "en": "Hydroalcoholic extraction",
+        "zh": "水醇提取"
+      },
+      "description": {
+        "fr": "Extraction en cuve à l’eau et à l’alcool.",
+        "en": "Tank extraction with water and alcohol.",
+        "zh": "以水和酒精进行罐式提取。"
+      }
+    },
+    {
+      "image": "/src/assets/img/use-extrait-liquide.jpg",
+      "title": {
+        "fr": "Extraits liquides",
+        "en": "Liquid extracts",
+        "zh": "液体提取物"
+      },
+      "description": {
+        "fr": "Extraits concentrés 1X, 2X et plus.",
+        "en": "Concentrated 1X, 2X and stronger extracts.",
+        "zh": "1X、2X 及更高浓度的提取物。"
+      }
+    },
+    {
+      "image": "/src/assets/img/use-spiritueux.jpg",
+      "title": {
+        "fr": "Arômes et spiritueux",
+        "en": "Flavourings and spirits",
+        "zh": "香精与烈酒"
+      },
+      "description": {
+        "fr": "Boissons, glaces industrielles et spiritueux.",
+        "en": "Drinks, industrial ice cream and spirits.",
+        "zh": "饮料、工业冰淇淋和烈酒。"
+      }
+    }
+  ]
+}

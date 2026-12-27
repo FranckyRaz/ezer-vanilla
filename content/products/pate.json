@@ -1,0 +1,137 @@
+{
+  "visible": true,
+  "position": 90,
+  "family": "processed",
+  "address": {
+    "fr": "page-de-vanille",
+    "en": "paste-vanilla",
+    "zh": "paste-vanilla"
+  },
+  "images": [
+    "/src/assets/img/pate.jpg",
+    "/src/assets/img/pate-2.jpg",
+    "/src/assets/img/pate-3.jpg"
+  ],
+  "figures": {
+    "shelf": "18–24"
+  },
+  "facts": [
+    "dosage",
+    "shelf"
+  ],
+  "text": {
+    "fr": {
+      "name": "Pâte de vanille",
+      "grade": "Prête à l’emploi",
+      "kind": "Concentré aromatique avec grains",
+      "short": "Préparation onctueuse avec grains, à doser à la cuillère.",
+      "intro": "Une préparation dense, dosable à la cuillère et riche en grains visibles, pour gagner du temps en production.",
+      "origin": "Madagascar",
+      "packaging": "Petits pots",
+      "composition": "Extrait concentré de vanille, grains de vanille, sirop naturel ou glycérine, épaississant naturel",
+      "dosage": "5 g = 1 gousse",
+      "dosageText": "1 cuillère à café (environ 5 g) = 1 gousse entière",
+      "vanillinText": "Ajustée selon votre cahier des charges (par exemple, équivalent de 100 à 200 g de gousses par litre)",
+      "shelfText": "18 à 24 mois, à conserver au frais après ouverture",
+      "whyTitle": "La rapidité d’un extrait, le grain d’une gousse.",
+      "why": "Plus besoin de fendre et gratter les gousses une à une : la pâte réunit un extrait concentré et une multitude de grains noirs.\n\nSa texture dense permet un dosage précis, sans modifier vos préparations liquides ou crémeuses.",
+      "usesTitle": "Pour les ateliers à fort débit.",
+      "audience": [
+        "Traiteurs",
+        "Pâtisseries à fort débit",
+        "Chaînes de boulangerie",
+        "Cours de cuisine",
+        "Particuliers passionnés"
+      ]
+    },
+    "en": {
+      "name": "Vanilla Paste",
+      "grade": "Ready to use",
+      "kind": "Aromatic concentrate with seeds",
+      "short": "A smooth paste with seeds, measured by the spoon.",
+      "intro": "A dense paste, measured by the spoon and full of visible seeds, that saves time in production.",
+      "origin": "Madagascar",
+      "packaging": "Small jars",
+      "composition": "Concentrated vanilla extract, vanilla seeds, natural syrup or glycerine, natural thickener",
+      "dosage": "5 g = 1 pod",
+      "dosageText": "1 teaspoon (about 5 g) = 1 whole pod",
+      "vanillinText": "Adjusted to your specification (for example, equivalent to 100–200 g of pods per litre)",
+      "shelfText": "18–24 months, refrigerate after opening",
+      "whyTitle": "The speed of an extract, the seeds of a pod.",
+      "why": "No more splitting and scraping pods one by one: the paste combines a concentrated extract with a multitude of black seeds.\n\nIts dense texture allows precise dosing without altering liquid or creamy preparations.",
+      "usesTitle": "For high-volume kitchens.",
+      "audience": [
+        "Caterers",
+        "High-volume pastry shops",
+        "Bakery chains",
+        "Cookery schools",
+        "Home enthusiasts"
+      ]
+    },
+    "zh": {
+      "name": "香草酱",
+      "grade": "即用型",
+      "kind": "含香草籽的浓缩酱",
+      "short": "质地顺滑，含香草籽，按勺计量。",
+      "intro": "质地浓稠，可按勺计量，香草籽清晰可见，节省生产时间。",
+      "origin": "马达加斯加",
+      "packaging": "小罐装",
+      "composition": "浓缩香草提取物、香草籽、天然糖浆或甘油、天然增稠剂",
+      "dosage": "5 克 = 1 根",
+      "dosageText": "1 茶匙（约 5 克）= 1 整根香草荚",
+      "vanillinText": "可按您的要求调整（例如每升相当于 100–200 克香草荚）",
+      "shelfText": "18–24 个月，开封后请冷藏",
+      "whyTitle": "提取物的便捷，香草荚的籽粒。",
+      "why": "无需逐根剖开刮籽：香草酱将浓缩提取物与大量黑色香草籽结合在一起。\n\n质地浓稠，便于精确计量，不影响液体或奶油类配方。",
+      "usesTitle": "适合高产量厨房。",
+      "audience": [
+        "餐饮承办商",
+        "高产量甜品店",
+        "连锁面包店",
+        "烹饪学校",
+        "烘焙爱好者"
+      ]
+    }
+  },
+  "uses": [
+    {
+      "image": "/src/assets/img/use-gateau.jpg",
+      "title": {
+        "fr": "Gâteaux et glaçages",
+        "en": "Cakes and icings",
+        "zh": "蛋糕与糖霜"
+      },
+      "description": {
+        "fr": "Pâtes à gâteaux, nappages et glaçages.",
+        "en": "Cake batters, toppings and icings.",
+        "zh": "蛋糕糊、淋面和糖霜。"
+      }
+    },
+    {
+      "image": "/src/assets/img/use-mousse.jpg",
+      "title": {
+        "fr": "Mousses et crèmes",
+        "en": "Mousses and creams",
+        "zh": "慕斯与奶油"
+      },
+      "description": {
+        "fr": "Mousses et crèmes fouettées.",
+        "en": "Mousses and whipped creams.",
+        "zh": "慕斯和打发奶油。"
+      }
+    },
+    {
+      "image": "/src/assets/img/use-sauce.jpg",
+      "title": {
+        "fr": "Sauces froides",
+        "en": "Cold sauces",
+        "zh": "冷酱汁"
+      },
+      "description": {
+        "fr": "Des grains visibles, sans longue infusion.",
+        "en": "Visible seeds without a long infusion.",
+        "zh": "无需长时间浸泡即可看到香草籽。"
+      }
+    }
+  ]
+}

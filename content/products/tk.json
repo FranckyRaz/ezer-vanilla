@@ -1,0 +1,134 @@
+{
+  "visible": true,
+  "position": 20,
+  "family": "pods",
+  "address": {
+    "fr": "vanille-noir-tk",
+    "en": "vanilla-black-tk",
+    "zh": "vanilla-black-tk"
+  },
+  "images": [
+    "/src/assets/img/tk.jpg",
+    "/src/assets/img/tk-2.jpg"
+  ],
+  "figures": {
+    "moisture": "25–30 %",
+    "length": "14–20 cm",
+    "vanillin": "1,6–2,2 %",
+    "shelf": "24"
+  },
+  "facts": [
+    "moisture",
+    "length",
+    "vanillin"
+  ],
+  "text": {
+    "fr": {
+      "name": "Vanille Noire TK",
+      "grade": "TK",
+      "kind": "Gousse non fendue, robe brune uniforme",
+      "short": "Gousses souples et parfumées, un bon équilibre entre qualité et rendement.",
+      "intro": "L’intensité aromatique de la vanille de Madagascar, pour les professionnels qui cherchent l’équilibre entre qualité et rendement.",
+      "origin": "SAVA, Madagascar : Sambava, Antalaha, Vohémar, Andapa",
+      "packaging": "Sous vide alimentaire hermétique",
+      "method": "Échaudage doux, étuvage prolongé, séchage lent et affinage long en caisses de palissandre",
+      "criteria": "Non fendue, robe brune uniforme, très brillante, forte densité de pulpe",
+      "shelfText": "24 mois, dans un endroit frais, sec et à l’abri de la lumière",
+      "whyTitle": "Une vanille pensée pour la transformation.",
+      "why": "La TK convient aux applications où l’arôme doit s’exprimer pleinement, sans que l’aspect de chaque gousse soit le critère principal.\n\nAprès affinage, les gousses sont triées à la main. Elles restent souples et aromatiques, adaptées à l’extraction, aux glaces, à la pâtisserie et aux pâtes de vanille.",
+      "usesTitle": "Pour la transformation et l’extraction.",
+      "audience": [
+        "Pâtisseries et biscuiteries",
+        "Glaciers",
+        "Extracteurs de vanille",
+        "Agroalimentaire",
+        "Chocolatiers"
+      ]
+    },
+    "en": {
+      "name": "Black TK Vanilla",
+      "grade": "TK",
+      "kind": "Unsplit pod, even brown colour",
+      "short": "Supple, fragrant pods with a good balance of quality and yield.",
+      "intro": "The aromatic intensity of Madagascar vanilla, for professionals looking for a balance between quality and yield.",
+      "origin": "SAVA, Madagascar: Sambava, Antalaha, Vohémar, Andapa",
+      "packaging": "Airtight, food-grade vacuum pack",
+      "method": "Gentle scalding, extended sweating, slow drying and long conditioning in rosewood boxes",
+      "criteria": "Unsplit, even brown colour, very glossy, dense pulp",
+      "shelfText": "24 months in a cool, dry place away from light",
+      "whyTitle": "A vanilla made for processing.",
+      "why": "TK suits applications where the aroma must come through fully and the look of each pod is not the main concern.\n\nAfter conditioning, the pods are sorted by hand. They stay supple and aromatic, well suited to extraction, ice cream, pastry and vanilla paste.",
+      "usesTitle": "For processing and extraction.",
+      "audience": [
+        "Pastry and biscuit makers",
+        "Ice-cream makers",
+        "Vanilla extractors",
+        "Food manufacturers",
+        "Chocolatiers"
+      ]
+    },
+    "zh": {
+      "name": "TK 级黑香草荚",
+      "grade": "TK 级",
+      "kind": "未开裂，色泽均匀棕褐",
+      "short": "柔软芳香，兼顾品质与出品率。",
+      "intro": "具有马达加斯加香草的浓郁香气，适合希望兼顾品质与出品率的专业客户。",
+      "origin": "马达加斯加 SAVA 地区：桑巴瓦、安塔拉哈、武海马尔、安达帕",
+      "packaging": "食品级密封真空包装",
+      "method": "温和杀青、延长发汗、缓慢干燥、红木箱长期陈化",
+      "criteria": "未开裂，棕褐色均匀，光泽度高，果肉密实",
+      "shelfText": "24 个月，存放于阴凉干燥避光处",
+      "whyTitle": "为加工而选的香草。",
+      "why": "TK 级适合需要充分展现香气、而不以单荚外观为主要标准的用途。\n\n陈化后经手工分选，荚体保持柔软芳香，适合提取、冰淇淋、烘焙和香草酱。",
+      "usesTitle": "适合加工与提取。",
+      "audience": [
+        "烘焙与饼干厂",
+        "冰淇淋制造商",
+        "香草提取商",
+        "食品工业",
+        "巧克力制造商"
+      ]
+    }
+  },
+  "uses": [
+    {
+      "image": "/src/assets/img/use-extrait.jpg",
+      "title": {
+        "fr": "Extraits et arômes",
+        "en": "Extracts and flavourings",
+        "zh": "提取物与香精"
+      },
+      "description": {
+        "fr": "Base aromatique pour extraits et arômes de vanille.",
+        "en": "An aromatic base for vanilla extracts and flavourings.",
+        "zh": "香草提取物和香精的芳香基料。"
+      }
+    },
+    {
+      "image": "/src/assets/img/use-cremes.jpg",
+      "title": {
+        "fr": "Glaces et crèmes",
+        "en": "Ice cream and creams",
+        "zh": "冰淇淋与奶油"
+      },
+      "description": {
+        "fr": "Glaces, crèmes et préparations laitières.",
+        "en": "Ice cream, creams and dairy preparations.",
+        "zh": "冰淇淋、奶油和乳制品。"
+      }
+    },
+    {
+      "image": "/src/assets/img/use-patisserie.jpg",
+      "title": {
+        "fr": "Pâtisserie et chocolat",
+        "en": "Pastry and chocolate",
+        "zh": "烘焙与巧克力"
+      },
+      "description": {
+        "fr": "Biscuits, chocolats et pâtes de vanille.",
+        "en": "Biscuits, chocolate and vanilla paste.",
+        "zh": "饼干、巧克力和香草酱。"
+      }
+    }
+  ]
+}

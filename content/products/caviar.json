@@ -1,0 +1,139 @@
+{
+  "visible": true,
+  "position": 100,
+  "family": "processed",
+  "address": {
+    "fr": "caviar-de-vanille",
+    "en": "caviar-vanilla",
+    "zh": "caviar-vanilla"
+  },
+  "images": [
+    "/src/assets/img/caviar.jpg",
+    "/src/assets/img/caviar-2.jpg",
+    "/src/assets/img/caviar-3.jpg"
+  ],
+  "figures": {
+    "moisture": "15–20 %",
+    "shelf": "24"
+  },
+  "facts": [
+    "seeds",
+    "moisture",
+    "shelf"
+  ],
+  "text": {
+    "fr": {
+      "name": "Caviar de vanille",
+      "grade": "100 % grains",
+      "kind": "Grains purs extraits des gousses",
+      "short": "Les graines seules, au parfum intense et raffiné.",
+      "intro": "Des graines de vanille pures, séparées de leur gousse, pour une présence visuelle forte et un arôme immédiat.",
+      "origin": "SAVA, Madagascar : Sambava, Antalaha, Vohémar, Andapa",
+      "packaging": "Sous vide ou pot hermétique",
+      "composition": "100 % grains de vanille purs",
+      "method": "Égrainage mécanique ou manuel de gousses Gourmet, filtration et séchage doux",
+      "criteria": "Grains noirs brillants, sans fibres de gousse ni additif",
+      "seeds": "100 %",
+      "vanillinText": "Naturellement élevée",
+      "whyTitle": "La gousse, sans les fibres.",
+      "why": "Les graines de gousses Gourmet sont séparées avec soin, puis conditionnées pures, sans conservateur ni arôme ajouté.\n\nSa texture onctueuse et brillante le distingue de la poudre. Il convient aux créations haut de gamme et à la cosmétique.",
+      "usesTitle": "Pour les créations signature.",
+      "audience": [
+        "Glaciers",
+        "Maîtres chocolatiers",
+        "Haute gastronomie",
+        "Confiseurs",
+        "Cosmétique haut de gamme"
+      ]
+    },
+    "en": {
+      "name": "Vanilla Caviar",
+      "grade": "100% seeds",
+      "kind": "Pure seeds taken from the pods",
+      "short": "The seeds alone, with an intense, refined fragrance.",
+      "intro": "Pure vanilla seeds, separated from the pod, for a striking look and immediate aroma.",
+      "origin": "SAVA, Madagascar: Sambava, Antalaha, Vohémar, Andapa",
+      "packaging": "Vacuum pack or airtight jar",
+      "composition": "100% pure vanilla seeds",
+      "method": "Seeds removed from Gourmet pods by machine or by hand, filtered and gently dried",
+      "criteria": "Glossy black seeds, no pod fibre, no additives",
+      "seeds": "100%",
+      "vanillinText": "Naturally high",
+      "whyTitle": "The pod, without the fibre.",
+      "why": "Seeds from Gourmet pods are carefully separated and packed pure, with no preservatives or added flavouring.\n\nA smooth, glossy texture sets it apart from powder. It suits high-end creations and cosmetics.",
+      "usesTitle": "For signature creations.",
+      "audience": [
+        "Ice-cream makers",
+        "Master chocolatiers",
+        "Fine dining",
+        "Confectioners",
+        "Premium cosmetics"
+      ]
+    },
+    "zh": {
+      "name": "香草籽",
+      "grade": "100% 籽粒",
+      "kind": "从香草荚中取出的纯籽",
+      "short": "仅取籽粒，香气浓郁细腻。",
+      "intro": "从荚中分离出的纯香草籽，视觉效果鲜明，香气即刻释放。",
+      "origin": "马达加斯加 SAVA 地区：桑巴瓦、安塔拉哈、武海马尔、安达帕",
+      "packaging": "真空包装或密封罐",
+      "composition": "100% 纯香草籽",
+      "method": "以机械或手工从美食级香草荚中取籽，经过滤和温和干燥",
+      "criteria": "黑亮籽粒，无荚纤维，无添加剂",
+      "seeds": "100%",
+      "vanillinText": "天然含量高",
+      "whyTitle": "只留精华，不含纤维。",
+      "why": "从美食级香草荚中细心分离籽粒，纯净包装，不添加防腐剂或香精。\n\n质地油润有光泽，有别于香草粉，适合高端作品和化妆品。",
+      "usesTitle": "适合招牌作品。",
+      "audience": [
+        "冰淇淋制造商",
+        "巧克力大师",
+        "高级餐饮",
+        "糖果制造商",
+        "高端化妆品"
+      ]
+    }
+  },
+  "uses": [
+    {
+      "image": "/src/assets/img/use-entremets.jpg",
+      "title": {
+        "fr": "Entremets et ganaches",
+        "en": "Entremets and ganaches",
+        "zh": "慕斯蛋糕与甘纳许"
+      },
+      "description": {
+        "fr": "Nappages et ganaches de macarons.",
+        "en": "Glazes and macaron ganaches.",
+        "zh": "淋面和马卡龙甘纳许。"
+      }
+    },
+    {
+      "image": "/src/assets/img/use-chocolat.jpg",
+      "title": {
+        "fr": "Bonbons de chocolat",
+        "en": "Filled chocolates",
+        "zh": "夹心巧克力"
+      },
+      "description": {
+        "fr": "Chocolats fins et confiserie.",
+        "en": "Fine chocolates and confectionery.",
+        "zh": "精品巧克力和糖果。"
+      }
+    },
+    {
+      "image": "/src/assets/img/use-cosmetique.jpg",
+      "title": {
+        "fr": "Cosmétique",
+        "en": "Cosmetics",
+        "zh": "化妆品"
+      },
+      "description": {
+        "fr": "Huiles et sérums haut de gamme.",
+        "en": "Premium oils and serums.",
+        "zh": "高端精油和精华液。"
+      }
+    }
+  ]
+}

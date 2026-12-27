@@ -1,0 +1,14 @@
+---
+import Card from '../components/Card.astro';
+import { products, families, tr } from '../lib/content.js';
+const { lang } = Astro.props;
+const groups = families.map((f) => [tr(f.name, lang) || f.id, products.filter((p) => p.family === f.id)]);
+const known = families.map((f) => f.id);
+groups.push(['', products.filter((p) => !known.includes(p.family))]);
+---
+{groups.filter(([, items]) => items.length).map(([name, items]) => (
+  <section class="wrap family">
+    {name && <h2>{name}</h2>}
+    <div class="grid three">{items.map((p) => <Card product={p} {lang} />)}</div>
+  </section>
+))}
