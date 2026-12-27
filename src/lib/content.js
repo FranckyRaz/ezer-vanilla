@@ -42,7 +42,7 @@ export const base = import.meta.env.BASE_URL.replace(/\/*$/, '/');
 
 const paths = new Map();
 for (const lang of langs) {
-  const used = new Set(['404', 'en', 'zh']);
+  const used = new Set(['404', 'admin', 'en', 'zh']);
   for (const [kind, items] of [['page', pages], ['product', products]]) {
     for (const item of items) {
       let slug = '';

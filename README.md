@@ -27,6 +27,8 @@ Everything visitors read or see is edited in [Pages CMS](https://app.pagescms.or
 labels: products, categories, pages and their sections, contact details, buttons and photos.
 Each save is a commit, so the preview updates by itself and earlier versions can be recovered.
 
+The address `/admin/` on the site is a shortcut that opens the editor.
+
 First-time setup, by the owner of this repository:
 
 1. Sign in at <https://app.pagescms.org> with GitHub and install its GitHub App on this
